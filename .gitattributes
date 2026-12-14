@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.po -text
+*.png binary
+*.zip binary
+*.mcz binary
+skills/** -text whitespace=cr-at-eol
+assets/** -text
+# These upstream notices are hashed verbatim, including their whitespace.
+assets/additions/licenses/** -whitespace

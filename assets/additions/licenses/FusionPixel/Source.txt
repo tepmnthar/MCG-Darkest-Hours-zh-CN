@@ -1,0 +1,2 @@
+10px and 12px bitmaps adapted from Fusion Pixel Font 2026.11.10, proportional zh_hans BDF. Source: https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10
+The 10px glyph U+9ACB combines native glyph components from U+9ABC, U+9AD6 and U+7F06. The separate 14px tier uses the v2 SimSun bitmap data.
