@@ -1,0 +1,1946 @@
+{
+  "data/iface/mechrep.fit": {
+    "source": "MISC.FST > data/iface/mechrep.fit",
+    "sha256": "611174ed96acbd56625a1fcc8d604530c2caadb7648a7ddd25e44eb6dfd847c9"
+  },
+  "data/missions/01a30ce0_6cd3_1240_be78_444553540000.fit": {
+    "source": "Trialv1.1.FST > data/missions/01a30ce0_6cd3_1240_be78_444553540000.fit",
+    "sha256": "2fb89aa694e2b6eff1d3c3002fa196bf625e569600225a8977753d9ad61e17ab"
+  },
+  "data/missions/02822e60_1f36_11d7_8da7_0010b54bba60.fit": {
+    "source": "CheeseDV.FST > data/missions/02822e60_1f36_11d7_8da7_0010b54bba60.fit",
+    "sha256": "f9bf157fa3698361ac9929014bf621882f1cf9e9295747c22b53fa92181f21a6"
+  },
+  "data/missions/0784c9c0_82c8_11d4_9b42_f1eccbbfe54b.fit": {
+    "source": "TC0203.FST > data/missions/0784c9c0_82c8_11d4_9b42_f1eccbbfe54b.fit",
+    "sha256": "420c930f1e4d53507c7699be5d6de689215b5c4c6d61a0ead31f012ba17095bd"
+  },
+  "data/missions/08927440_9c66_11d4_81aa_144104c10000.fit": {
+    "source": "OP1MIS3.FST > data/missions/08927440_9c66_11d4_81aa_144104c10000.fit",
+    "sha256": "6e4c688e374b049ac5f9436d092fb55261c22bb571eebfd77d2e9153d9f919e0"
+  },
+  "data/missions/08927441_9c66_11d4_81aa_144104c10000.fit": {
+    "source": "OP1MIS2.FST > data/missions/08927441_9c66_11d4_81aa_144104c10000.fit",
+    "sha256": "c280736fe190495ef87cd395c6a1bcbfe28c876592c39416df881d93968eeae3"
+  },
+  "data/missions/0d3d4dc0_166f_11d5_834c_d1085ce33e23.fit": {
+    "source": "Exo_N1.FST > data/missions/0d3d4dc0_166f_11d5_834c_d1085ce33e23.fit",
+    "sha256": "8918f62cc8bd394406c2e025925387ee038dc9ff07753b711ddc4134066e74c9"
+  },
+  "data/missions/0fe4acc0_9c6d_11d4_81aa_144104c10000.fit": {
+    "source": "OP1MIS4.FST > data/missions/0fe4acc0_9c6d_11d4_81aa_144104c10000.fit",
+    "sha256": "1117d37aa69e1a7474ac38fba6fdab89b2a26b8ade048e4d0c8de1cfdd881c4a"
+  },
+  "data/missions/116d3600_712b_11d5_b342_8ae8c9b1e62b.fit": {
+    "source": "X_5_2_F2.FST > data/missions/116d3600_712b_11d5_b342_8ae8c9b1e62b.fit",
+    "sha256": "3529aedfc69b6c98ebe65db12e41b42dc8f9bec6d4b7ff12cceb1383259cc0f3"
+  },
+  "data/missions/17c9b3e0_b103_11d4_81aa_943804c10000.fit": {
+    "source": "OP3MIS2.FST > data/missions/17c9b3e0_b103_11d4_81aa_943804c10000.fit",
+    "sha256": "ff7e97e625116222de5467b6a3414bf80a19fab680dc22ffdfe086875bf7ae88"
+  },
+  "data/missions/19639000_845c_11d4_9b42_f06b18cfbed1.fit": {
+    "source": "TC0302.FST > data/missions/19639000_845c_11d4_9b42_f06b18cfbed1.fit",
+    "sha256": "4311ac25804d824e91fed07283a8e90f22be47a943df1008188ce1f4e754662d"
+  },
+  "data/missions/1ba39dd9_2bdf_4cbb_aac5_e36f6a46b759.fit": {
+    "source": "Bandits.FST > data/missions/1ba39dd9_2bdf_4cbb_aac5_e36f6a46b759.fit",
+    "sha256": "034ee5a252d77460cfd9766abf7738de478c9ac3f67bdfdb94ed0226335587da"
+  },
+  "data/missions/1cd47523_1bac_11e7_9fd1_0008a1932759.fit": {
+    "source": "RizZ0102.dpk > rizz0101.fst > data/missions/1cd47523_1bac_11e7_9fd1_0008a1932759.fit",
+    "sha256": "e95c22ef01d3776c4ec7f310c8bd79768f54760c72ffb33e2cd5bae2ba673a3f"
+  },
+  "data/missions/1e860be0_106d_11d7_b01c_444553540001.fit": {
+    "source": "DarkCity.FST > data/missions/1e860be0_106d_11d7_b01c_444553540001.fit",
+    "sha256": "6af13d9d1b1c660638063c979e403ca52d100e89b84890ce86abc3c7b605ca62"
+  },
+  "data/missions/23819400_ac1d_11d3_9ad2_a9f9c018443d.fit": {
+    "source": "yankee11.FST > data/missions/23819400_ac1d_11d3_9ad2_a9f9c018443d.fit",
+    "sha256": "0bde184e3fa70f1559c42aa5eff1d352911e8d22f2f148c060963b3be5bf01a2"
+  },
+  "data/missions/2626e4e0_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_11_v1.FST > data/missions/2626e4e0_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "1bf4aef9daf072b2768352d0c68cfc4e1827883bcdf6976a442263294beef6cf"
+  },
+  "data/missions/2626e4e1_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_12_v1.FST > data/missions/2626e4e1_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "0dfacd5de5f7967784b03f9373d04ac2db8a3139cb052e28bd78e7fe3b26e69e"
+  },
+  "data/missions/2626e4e2_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_13_v1.FST > data/missions/2626e4e2_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "d4ecf403530ca039434178ce9a4c102655da93e552aa6a7e2bc3239321aa9846"
+  },
+  "data/missions/2626e4e3_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_14_v1.FST > data/missions/2626e4e3_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "555c3072a0dfd4b440d02a779989d633035af18c601ba88be6c0bada171984f1"
+  },
+  "data/missions/2626e4e4_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_21_v1.FST > data/missions/2626e4e4_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "775d068aff875ab924978368d8f507dbcf8d7948e00a0f82f52706c4af645205"
+  },
+  "data/missions/2626e4e5_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_22_v1.FST > data/missions/2626e4e5_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "977c0376a65564a60f5ab05bced74e7449cc14ef55594e2336c2d1d7774dd8c0"
+  },
+  "data/missions/2626e4e6_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_23_v1.FST > data/missions/2626e4e6_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "18668bbc8c141eb07f2e0d066a388ce1acb0e3192e222a3f5b9e7c570a92f4b9"
+  },
+  "data/missions/2626e4e7_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_24_v1.FST > data/missions/2626e4e7_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "7c816e4fb07f7e744bb91aef1229221737db4f55245425f153ef9177b71f7a08"
+  },
+  "data/missions/2626e4e8_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_31_v1.FST > data/missions/2626e4e8_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "555ed5eb14c747cfa3f2999448aad48e4134a1e5ff0baae63f1485f7650bf258"
+  },
+  "data/missions/2626e4e9_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_32_v1.FST > data/missions/2626e4e9_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "aeb55fe67f7dd2f81deaf9c2c8b03ad916dd3e5250a09805f2fc30531358a343"
+  },
+  "data/missions/2626e4ea_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_33_v1.FST > data/missions/2626e4ea_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "37f90c7a32fab584ecfaa48d0b210e246892017e3cd7d450a2ea81ed609f36ad"
+  },
+  "data/missions/2626e4eb_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_34_v1.FST > data/missions/2626e4eb_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "56fbb570874d3ed19b58cb8f0ed78acfa45d59fc4502852845cf5fc5e7c27daa"
+  },
+  "data/missions/2626e4ec_b391_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_35_v1.FST > data/missions/2626e4ec_b391_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "10162250f35e790a2d499864871ea0b591b706703d79f2cf856e9459abe6a69a"
+  },
+  "data/missions/2638d320_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP2MIS1.FST > data/missions/2638d320_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "c8a49a0957aee26ba37d73d16c96d62bcfdf674424da0a8cbea6333ab2515530"
+  },
+  "data/missions/2638d321_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP2MIS2.FST > data/missions/2638d321_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "72034633c0c97435f1c76f4b531f27437d4910ebc2424f8cd865b992b1b68fef"
+  },
+  "data/missions/2638d322_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP2MIS3.FST > data/missions/2638d322_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "cf75b0fbde8c8e8b3e8754cc4c991f5e5bbb4d9f969dcddec63622b3fd07e49c"
+  },
+  "data/missions/2638d323_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP2MIS4.FST > data/missions/2638d323_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "3fb8950479502b6f1b96cf6ed9255ccbe749b5ab27949a7fa8b007f63e9d161c"
+  },
+  "data/missions/2638d324_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP3MIS1.FST > data/missions/2638d324_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "c23e1d16ea680275e73fc0fd04710a5c4d01e1db0ab1aa0e9813d59ef571f7a3"
+  },
+  "data/missions/2638d326_b108_11d4_81aa_943804c10000.fit": {
+    "source": "OP3MIS4.FST > data/missions/2638d326_b108_11d4_81aa_943804c10000.fit",
+    "sha256": "4be92d722329a2ae6571303ee1e531428295ea9e87ca218072f1fc61f71c052b"
+  },
+  "data/missions/2768dce0_8390_11d4_9b42_ed1cd27dd25c.fit": {
+    "source": "TC0204.FST > data/missions/2768dce0_8390_11d4_9b42_ed1cd27dd25c.fit",
+    "sha256": "a36b2bd5eec5a51e838d96b5e3649b0a4cf50eba6a7d005f16ed2a05f31b06e1"
+  },
+  "data/missions/28431129_47b4_4bbc_a5be_fbd38b3e60b5.fit": {
+    "source": "OnionDV.FST > data/missions/28431129_47b4_4bbc_a5be_fbd38b3e60b5.fit",
+    "sha256": "6840f14b8842c36931463c2ace0b20442a212f3d4aab949d09a001e5f12366c9"
+  },
+  "data/missions/29efe380_1eec_11d5_834c_842cce029e20.fit": {
+    "source": "E_1_8a.FST > data/missions/29efe380_1eec_11d5_834c_842cce029e20.fit",
+    "sha256": "ec204320803fbdbeb7531da460f06d03d8919b9679c2d5e2ff3e90e68e465ea8"
+  },
+  "data/missions/2cfd5a20_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "7Defend.FST > data/missions/2cfd5a20_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "232dc6dbab52a120f8095748e404cc4f58d21c880409c467ad5cf191fa9beae6"
+  },
+  "data/missions/2cfd5a21_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "4BigGuns.FST > data/missions/2cfd5a21_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "1953df86dda7dc369bf02b660ed76af9b22878aedaf8b882eec90a8e0b31d7e5"
+  },
+  "data/missions/2cfd5a22_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "5Spaceport.FST > data/missions/2cfd5a22_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "7c2ce47bfeed28c5b074bcdeacc4d73b299bf43c63d1a3cbada3893f19478902"
+  },
+  "data/missions/2cfd5a23_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "1Drop.FST > data/missions/2cfd5a23_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "b4fe75579790a7a2f0fc638a8e1025dffad3a92901d20b8d069d59063ee7b459"
+  },
+  "data/missions/2cfd5a24_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "2Regroup.FST > data/missions/2cfd5a24_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "2935076c613cdbcb94300616b12e4e5bf16dd9789964268949dfdd8daa39423d"
+  },
+  "data/missions/2cfd5a25_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "3Factory.FST > data/missions/2cfd5a25_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "5e6154d2108cd07575907fc277b3f6bd2cc1fece81336fea7197dea9642a97cc"
+  },
+  "data/missions/2cfd5a26_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "8Cleanup.FST > data/missions/2cfd5a26_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "84c2af39e786dfe027b8547f6c85614788b52d336e72631a0db52b800328caac"
+  },
+  "data/missions/2cfd5a28_b562_11d3_b3ac_00600820ac6a.fit": {
+    "source": "9Final.FST > data/missions/2cfd5a28_b562_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "bd7f872b371f5627e4b8184725e528a699c54fc81f17f6394ff47d882c5961de"
+  },
+  "data/missions/2f416e40_82f3_11d7_8da9_0010b54bba60.fit": {
+    "source": "PUNCTURE.FST > data/missions/2f416e40_82f3_11d7_8da9_0010b54bba60.fit",
+    "sha256": "334efc8e45f388430d1780098d4ad63ee70cad088731a0905622c099066bca39"
+  },
+  "data/missions/2player1.fit": {
+    "source": "MISSION.FST > data/missions/2player1.fit",
+    "sha256": "6ed7c54a93099df21c07331ad2ad0c2a0341c0694ec517a4188cfc8568a6d384"
+  },
+  "data/missions/2player2.fit": {
+    "source": "MISSION.FST > data/missions/2player2.fit",
+    "sha256": "7ba4f940c88a5892f6a37d0384a5870c15a783f59d1e1361153e7c911a98a070"
+  },
+  "data/missions/3000a859_e905_429b_a245_28db1e960068.fit": {
+    "source": "shoogun2.FST > data/missions/3000a859_e905_429b_a245_28db1e960068.fit",
+    "sha256": "92e76b35dd528f758309af34de18a1d15c5fc9d028adde61ec696b71461584c0"
+  },
+  "data/missions/314a4a60_b42c_11d4_81aa_a43604c10000.fit": {
+    "source": "OP3MIS3.FST > data/missions/314a4a60_b42c_11d4_81aa_a43604c10000.fit",
+    "sha256": "fcaf0eb3afd4d0f6871b86960d641e9e1cb320546034d046ba8dab34b244f470"
+  },
+  "data/missions/314a4a61_b42c_11d4_81aa_a43604c10000.fit": {
+    "source": "OP4MIS2a.FST > data/missions/314a4a61_b42c_11d4_81aa_a43604c10000.fit",
+    "sha256": "6d39c74dee867a794b2fbe76a1d9660c2cc9beb118a9831b606dc395b030134e"
+  },
+  "data/missions/314a4a63_b42c_11d4_81aa_a43604c10000.fit": {
+    "source": "OP4MIS1.FST > data/missions/314a4a63_b42c_11d4_81aa_a43604c10000.fit",
+    "sha256": "f5e065a2cc04bb7ce2e505f584b9e7f55ac8790c72b2a156f4b80a5f722bd21b"
+  },
+  "data/missions/3f678141_a770_11d3_a431_da3acd4d900e.fit": {
+    "source": "2nd_Refusal_War-P_01.FST > data/missions/3f678141_a770_11d3_a431_da3acd4d900e.fit",
+    "sha256": "29f02d943d4f6261c24bc79acae2ed4c3b4954d78b8f7d70882f9b9bf39f8b03"
+  },
+  "data/missions/3player1.fit": {
+    "source": "MISSION.FST > data/missions/3player1.fit",
+    "sha256": "3e5c1c66617e66f07491c688ab47993ba1316f110109655233658ef264a15986"
+  },
+  "data/missions/3player2.fit": {
+    "source": "MISSION.FST > data/missions/3player2.fit",
+    "sha256": "eab06038edbf21f5177a1db21c5460cbfc29b2faeea94fdb71d4ad9e2d8891df"
+  },
+  "data/missions/3player3.fit": {
+    "source": "MISSION.FST > data/missions/3player3.fit",
+    "sha256": "e8dd847f8848f8da63f465b74d6523e86d05e576184aeddf89784ca919da1037"
+  },
+  "data/missions/424ef0e0_bbed_11d4_81aa_243804c10000.fit": {
+    "source": "OP4MIS3.FST > data/missions/424ef0e0_bbed_11d4_81aa_243804c10000.fit",
+    "sha256": "8a6a5efb74790414e7d51867a0991ab4190b1f13e52cf47ab6df65ef703afe52"
+  },
+  "data/missions/43e89d00_b0ba_11d3_a431_edf700723864.fit": {
+    "source": "2nd_Refusal_War-P_11.FST > data/missions/43e89d00_b0ba_11d3_a431_edf700723864.fit",
+    "sha256": "87e9c19bee6ae3ab2fa6793fff8af69608fdc53be5b999297450ccdfd9f37b95"
+  },
+  "data/missions/45393aa2_6d40_11d4_982c_d0c81901d026.fit": {
+    "source": "blop3m3.FST > data/missions/45393aa2_6d40_11d4_982c_d0c81901d026.fit",
+    "sha256": "30646b3edd3a738b6a94935202c912e22c6011c25cb00d3bd7ccfc36e2259d0d"
+  },
+  "data/missions/45393aa4_6d40_11d4_982c_d0c81901d026.fit": {
+    "source": "blop3m5.FST > data/missions/45393aa4_6d40_11d4_982c_d0c81901d026.fit",
+    "sha256": "632341d04ed986ae6d368530fdc9e715e93aa764020ac99e27ad8ca1d030e314"
+  },
+  "data/missions/46cea580_a770_11d3_9ad2_de88e1789e3c.fit": {
+    "source": "yankee14a.FST > data/missions/46cea580_a770_11d3_9ad2_de88e1789e3c.fit",
+    "sha256": "56dbaaccdf959349566c5785bcc3daaa9a5163fe9034ce32c20194b5b4b1179e"
+  },
+  "data/missions/46f02e00_14e9_11d7_9866_444553540000.fit": {
+    "source": "GrandCanyonBrawl.FST > data/missions/46f02e00_14e9_11d7_9866_444553540000.fit",
+    "sha256": "44696712620a7f758865ce453af7df3763e65fad9b3793964e5071b096b12f00"
+  },
+  "data/missions/471b94a0_547e_11d5_bd33_00a0cc360eca.fit": {
+    "source": "O5M4v6.FST > data/missions/471b94a0_547e_11d5_bd33_00a0cc360eca.fit",
+    "sha256": "c62cb3dffca683faa4243dca62b990ea239c451d1b48c7773f6a4b79910b344f"
+  },
+  "data/missions/48640be0_bcac_11d4_81aa_043804c10000.fit": {
+    "source": "OP4MIS6.FST > data/missions/48640be0_bcac_11d4_81aa_043804c10000.fit",
+    "sha256": "47dcca11963b369112b56e429db575f41fbabd2cfc7d0f0034f0b0daf9832928"
+  },
+  "data/missions/4944fca0_83ee_11d4_9b42_b0dd951c204e.fit": {
+    "source": "TC0101.FST > data/missions/4944fca0_83ee_11d4_9b42_b0dd951c204e.fit",
+    "sha256": "27de117186870644875db735d90a1a7bcdef0a23e04f3c4a429d3bcfaeaaade6"
+  },
+  "data/missions/4e19f360_3941_11d7_8da7_0010b54bba60.fit": {
+    "source": "LEBOWSKI.FST > data/missions/4e19f360_3941_11d7_8da7_0010b54bba60.fit",
+    "sha256": "c210d2da501238221cca3455b9e0779a9e58d14befb5ec94ea537c6d9eda815c"
+  },
+  "data/missions/54be8620_6b7e_11d3_8314_e0e159c10000.fit": {
+    "source": "Shangs.FST > data/missions/54be8620_6b7e_11d3_8314_e0e159c10000.fit",
+    "sha256": "4290606b7c4f8b011c79ac748f0776197108383fe0c6f24be2ccf14aa950e0e4"
+  },
+  "data/missions/584d8120_a79f_11d4_81aa_842a04c10000.fit": {
+    "source": "OP4MIS5.FST > data/missions/584d8120_a79f_11d4_81aa_842a04c10000.fit",
+    "sha256": "e1afc35268dd746f871de5140c5407d7ece7d8e9fa6039cbafa697095d29eeea"
+  },
+  "data/missions/58f28c20_1776_11d8_8da9_0010b54bba60.fit": {
+    "source": "ARTYLAND.FST > data/missions/58f28c20_1776_11d8_8da9_0010b54bba60.fit",
+    "sha256": "a6def748ee261e113f9d803036f66904028599cb69e7754b7b5d80adce874869"
+  },
+  "data/missions/5b128b60_85af_11d4_9b42_def60fa728ed.fit": {
+    "source": "TC0201.FST > data/missions/5b128b60_85af_11d4_9b42_def60fa728ed.fit",
+    "sha256": "f7416922530c68794825fa9f5cd32ce0a6e5035218432ac3a3b17187285fdc9e"
+  },
+  "data/missions/5player1.fit": {
+    "source": "MISSION.FST > data/missions/5player1.fit",
+    "sha256": "804698abc24c241ca71e3858d897167a756886d0c52fea8bea80766576c7f81f"
+  },
+  "data/missions/5player2.fit": {
+    "source": "MISSION.FST > data/missions/5player2.fit",
+    "sha256": "fc94bce28e302813ca48c4cfe842ead964daeebc856c8114e7e22bae47c5129d"
+  },
+  "data/missions/5player3.fit": {
+    "source": "MISSION.FST > data/missions/5player3.fit",
+    "sha256": "54d503cd0c9a5db99440a4ec36d172392427c38b05446f1db9e22cc94898382a"
+  },
+  "data/missions/5player4.fit": {
+    "source": "MISSION.FST > data/missions/5player4.fit",
+    "sha256": "301b7121cf5b1ecd7a4f75a9db5cb19f00bdf3280fcbaceeaa11d09543d7b81b"
+  },
+  "data/missions/5player5.fit": {
+    "source": "MISSION.FST > data/missions/5player5.fit",
+    "sha256": "b22c34d7021efa228a60ec9946c1011b32b50c74822211d2b120ad002921ff80"
+  },
+  "data/missions/606f6fe0_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_41_v1.FST > data/missions/606f6fe0_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "b42612128c745757be45b8c56781504584d921a40830339517627376503dd335"
+  },
+  "data/missions/606f6fe1_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_42_v2.FST > data/missions/606f6fe1_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "3f75dfa00c39228b87af6628dc97bf17a59b91421ccbeeaf790c5e831d8ac7b1"
+  },
+  "data/missions/606f6fe2_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_43_v1.FST > data/missions/606f6fe2_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "f486241a214ef0906b940cf1e49e1834ac429dadec31bdfa92ab501e047d918e"
+  },
+  "data/missions/606f6fe3_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_44_v1.FST > data/missions/606f6fe3_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "1caca2279c97f44f44746f8244ae6a54f2e1bd0824fea48efc7f4067369eaa04"
+  },
+  "data/missions/606f6fe5_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_46_v1.FST > data/missions/606f6fe5_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "1dcd41ea71fe171cb4db663317c8e950d7bb010913fcc9e51281508d7eed4257"
+  },
+  "data/missions/606f6fe6_b392_11d4_9113_0080ad7a2a5f.fit": {
+    "source": "MW_45_v1.FST > data/missions/606f6fe6_b392_11d4_9113_0080ad7a2a5f.fit",
+    "sha256": "ec7427714b39487feaafcd5fb81e852f459d04064f7bff776d0617694a9e75f2"
+  },
+  "data/missions/62bcbcb1_cd45_479d_8cc4_87415fcec1be.fit": {
+    "source": "XRAYO4M1v2.FST > data/missions/62bcbcb1_cd45_479d_8cc4_87415fcec1be.fit",
+    "sha256": "aad03107e726f8dfd784c6838e87c94d65d555029873e202da7f742ac810b3aa"
+  },
+  "data/missions/66746ba0_5ef2_11d5_b342_c8cb974d2d7b.fit": {
+    "source": "X_1_3_F.FST > data/missions/66746ba0_5ef2_11d5_b342_c8cb974d2d7b.fit",
+    "sha256": "7e91e1be81afc5c4fab6b299be3cb736dd693a1176a40a1e4276a7b86193bf50"
+  },
+  "data/missions/6a0ed940_82b0_11d4_9b42_feb7104c3a87.fit": {
+    "source": "TC0202.FST > data/missions/6a0ed940_82b0_11d4_9b42_feb7104c3a87.fit",
+    "sha256": "76d56652cf06aec6a957b5f4116bfefad62a177734631be93d81356bc5392646"
+  },
+  "data/missions/6c437040_a9da_11d3_9ad2_444553540000.fit": {
+    "source": "yankee15.FST > data/missions/6c437040_a9da_11d3_9ad2_444553540000.fit",
+    "sha256": "6692d178a7f7ebb0ac7403ee783da6f36d2f11d159faee32e38d03303d41cdd8"
+  },
+  "data/missions/6c8f0b6e_4e68_4851_9574_7199d22de66e.fit": {
+    "source": "x2_5_F1.FST > data/missions/6c8f0b6e_4e68_4851_9574_7199d22de66e.fit",
+    "sha256": "f29a62f5059b116f50a4bc45c1b064ab3297f82a250b3a847c21ca115f56b83c"
+  },
+  "data/missions/6d9308f5_7d78_40b8_a129_30e632a05c9a.fit": {
+    "source": "2_2_vpi.FST > data/missions/6d9308f5_7d78_40b8_a129_30e632a05c9a.fit",
+    "sha256": "1b31515862bbc90e932ccf7a88ac930cfa4c2f332cfa32f774f0d3976e930ffe"
+  },
+  "data/missions/6f770d00_a113_11d3_9ad2_b91e068efe3b.fit": {
+    "source": "yankee13b.FST > data/missions/6f770d00_a113_11d3_9ad2_b91e068efe3b.fit",
+    "sha256": "4b56732af8ae151f1c28257cb261a45380d8ad821575d1657ce87dda5c9b0d28"
+  },
+  "data/missions/6player1.fit": {
+    "source": "MISSION.FST > data/missions/6player1.fit",
+    "sha256": "bd2d74bf66262900fe6a2bc43ad4f06ba302da6f9224e982b0561433978b1683"
+  },
+  "data/missions/6player2.fit": {
+    "source": "MISSION.FST > data/missions/6player2.fit",
+    "sha256": "6efab96ee023e07e30f4e9539a403bb0361d0d38c93ee9e3951b84c5608cdfcc"
+  },
+  "data/missions/6player3.fit": {
+    "source": "MISSION.FST > data/missions/6player3.fit",
+    "sha256": "25e2ce73acd0341ede686f71ddc9cf82106a86e5c6548ef40deb2a30f2a340a7"
+  },
+  "data/missions/6player4.fit": {
+    "source": "MISSION.FST > data/missions/6player4.fit",
+    "sha256": "aa5635ed6a0f5fbd9334f7895351a1ad7d30b14d55abe155a86ece71018e3746"
+  },
+  "data/missions/6player5.fit": {
+    "source": "MISSION.FST > data/missions/6player5.fit",
+    "sha256": "73866c5614af03706746f922ede77dfc296729e5ff305d3c410442462fbace58"
+  },
+  "data/missions/6player6.fit": {
+    "source": "MISSION.FST > data/missions/6player6.fit",
+    "sha256": "c5b4366cdbd08c1db317b1852570bf340e2861869f2d6733309e4cc1d69e18de"
+  },
+  "data/missions/731c5ea0_b3e8_11d3_b3ac_00600820ac6a.fit": {
+    "source": "6Infotake.FST > data/missions/731c5ea0_b3e8_11d3_b3ac_00600820ac6a.fit",
+    "sha256": "6109672db72279166d897867952e281b9a8fa57e7212ec223308ce750e81aa4e"
+  },
+  "data/missions/75603680_83a1_11d4_9b42_9240cac7124c.fit": {
+    "source": "TC0301.FST > data/missions/75603680_83a1_11d4_9b42_9240cac7124c.fit",
+    "sha256": "9e595dad7c38f3e97c1fca3d1cdb5821cd09c1fa29da53b132d3ccff1e76a85b"
+  },
+  "data/missions/767e5ffb_274e_4ab0_9b11_360d6eba4ff7.fit": {
+    "source": "BreechValleyTL.FST > data/missions/767e5ffb_274e_4ab0_9b11_360d6eba4ff7.fit",
+    "sha256": "0ec5c67429d3a760c02d7721de174743c30bd05736dc9dad02213fff0163c6aa"
+  },
+  "data/missions/791a0280_e656_11d3_971b_e47c16c10000.fit": {
+    "source": "zzDSCCorzinwa2a.FST > data/missions/791a0280_e656_11d3_971b_e47c16c10000.fit",
+    "sha256": "80cc0005829030b1e797d36294fc8fe626885e0c787373448553ca765bec4172"
+  },
+  "data/missions/792354a0_6ac0_11d3_8168_dc960cc10000.fit": {
+    "source": "MW3_1_2.FST > data/missions/792354a0_6ac0_11d3_8168_dc960cc10000.fit",
+    "sha256": "d8d85d8c0913a8fc24683c09fe46c9b05ac4ba67dfcf1774b2223889fec191a3"
+  },
+  "data/missions/81a2fe91_ccb7_4985_8c97_3e9dcef9d2f7.fit": {
+    "source": "Op3M1V5.FST > data/missions/81a2fe91_ccb7_4985_8c97_3e9dcef9d2f7.fit",
+    "sha256": "9527ce5fb5aeb2cf68cd6ce2270ee9a419b194c7b5be1b140e74944a47f29342"
+  },
+  "data/missions/834aeda0_3b3c_11d5_bb35_e83abad17f10.fit": {
+    "source": "op2m3v5.FST > data/missions/834aeda0_3b3c_11d5_bb35_e83abad17f10.fit",
+    "sha256": "dfa54c36b242956f647ae0d9f74985bad77747a42d2e1d3997552bcaaedb852a"
+  },
+  "data/missions/84370b20_5542_11d5_97d1_108466c1252c.fit": {
+    "source": "XRAYOp4Mis4V2.FST > data/missions/84370b20_5542_11d5_97d1_108466c1252c.fit",
+    "sha256": "be771be6b94562b86dd5c9547e682b334a6403426280640f0d3ca68ca669e4b3"
+  },
+  "data/missions/85fad7cd_5397_4169_916b_e9444d3cdf25.fit": {
+    "source": "2_1_v1.FST > data/missions/85fad7cd_5397_4169_916b_e9444d3cdf25.fit",
+    "sha256": "1078690ee4507f3b8892226f36aef0a8cd410953816f0af95291930b52d12cae"
+  },
+  "data/missions/89e7a600_089b_11d4_971b_340f19c10000.fit": {
+    "source": "Paranoia4U.FST > data/missions/89e7a600_089b_11d4_971b_340f19c10000.fit",
+    "sha256": "eab91315f67dcfdc44c918c265cfdfbaa828458628609f33f59446f044d07344"
+  },
+  "data/missions/8b878922_6e0e_11d4_982c_b45f3b6b6427.fit": {
+    "source": "blop3m4.FST > data/missions/8b878922_6e0e_11d4_982c_b45f3b6b6427.fit",
+    "sha256": "ca980c3bc7c264220d74d9e2fc2bd7fcbbb32b8e7889f41d08848c809432f3d8"
+  },
+  "data/missions/8d7e8220_5cd7_11d5_834c_fc8243b4fa20.fit": {
+    "source": "x5_1_F1.FST > data/missions/8d7e8220_5cd7_11d5_834c_fc8243b4fa20.fit",
+    "sha256": "b3f966df1fbf3393df987acd45fe0200d0a36ce99a6c9e5f404481e6f7555ec0"
+  },
+  "data/missions/8d7e8221_5cd7_11d5_834c_fc8243b4fa20.fit": {
+    "source": "x2_4_F.FST > data/missions/8d7e8221_5cd7_11d5_834c_fc8243b4fa20.fit",
+    "sha256": "b3343e0a811742fed7d7bed7f366f7d2cac210dc02fbb6de01f3b837f5c81c0d"
+  },
+  "data/missions/8d7e8224_5cd7_11d5_834c_fc8243b4fa20.fit": {
+    "source": "00_MUpdate.fst > data/missions/8d7e8224_5cd7_11d5_834c_fc8243b4fa20.fit",
+    "sha256": "c71a49d9d2a0a3624361b9f057bf727113a7d8ff83c71a096f71a88ba956b24b"
+  },
+  "data/missions/924e4b20_ddb5_11d3_971b_e47c16c10000.fit": {
+    "source": "zzDSCLeyland1.FST > data/missions/924e4b20_ddb5_11d3_971b_e47c16c10000.fit",
+    "sha256": "5ddfa53eb861b08f40e56f5201b725043ec51c12d83c9c29fbc13b14f2bb0fef"
+  },
+  "data/missions/94ddd483_8028_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_3.FST > data/missions/94ddd483_8028_11d4_9e11_00409500128a.fit",
+    "sha256": "c55d58735aefd50330e4243cda07d55b2d828ba403a57d3f1c428b0adf04cdc5"
+  },
+  "data/missions/9946fac0_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_0.FST > data/missions/9946fac0_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "2b6c5a830d44a1d50351e58ec28dd9e458a0d3bc23137b13d4e1c59932e45c96"
+  },
+  "data/missions/9946fac2_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_1.FST > data/missions/9946fac2_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "8258a3c3bae2da5cca2953cca116ee22677ca4c042358bcaca5faef1ff78cfae"
+  },
+  "data/missions/9946fac5_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_4.FST > data/missions/9946fac5_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "385051adc38452ca6c00d01c21cdb047fc2db5285596f7b0b6c2116224a5151e"
+  },
+  "data/missions/9946fac6_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_5.FST > data/missions/9946fac6_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "d4704a1ad0102dfe369859e8bcf40739a1a5f83ddc85d40891736569b58d3567"
+  },
+  "data/missions/9946fac8_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_6.FST > data/missions/9946fac8_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "2ea562712e7f33f2616959b972a36035960fbe8c20accf8d00f703d07997e885"
+  },
+  "data/missions/9946fac9_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_9.FST > data/missions/9946fac9_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "c53e5352697003a078e255e17691bd393474540ba8ca77599540e2ae1071dc14"
+  },
+  "data/missions/9946faca_80c7_11d4_9e11_00409500128a.fit": {
+    "source": "E_1_11.FST > data/missions/9946faca_80c7_11d4_9e11_00409500128a.fit",
+    "sha256": "a7e3199039ba17217c3ae9dcec027a58b3102e8ec56eaf89c334de6b6c772f1c"
+  },
+  "data/missions/9afc55bb_ecbc_4aea_90ee_2ae6d54e53df.fit": {
+    "source": "uk2.FST > data/missions/9afc55bb_ecbc_4aea_90ee_2ae6d54e53df.fit",
+    "sha256": "61ef5d7871041723863126e3e3a3f131ce3077ce9df153036dfb8a7599bf2dd1"
+  },
+  "data/missions/9b68f28d_a650_4e3e_8047_c6a94271ac1f.fit": {
+    "source": "NTbreach.FST > data/missions/9b68f28d_a650_4e3e_8047_c6a94271ac1f.fit",
+    "sha256": "4349ddf67d517cd76de735bfeb92318f9ec68895b1d12c19a7d68e5f7e441389"
+  },
+  "data/missions/a072c581_1579_11d5_834c_be80434fd920.fit": {
+    "source": "Exo_N2.FST > data/missions/a072c581_1579_11d5_834c_be80434fd920.fit",
+    "sha256": "a884ce65e3762b948f370f4258a921d7115ee1e5af550cf28896220cf8d0546e"
+  },
+  "data/missions/a072c582_1579_11d5_834c_be80434fd920.fit": {
+    "source": "Exo_N3.FST > data/missions/a072c582_1579_11d5_834c_be80434fd920.fit",
+    "sha256": "553773e720262a0bbc91dc53e12f82636e99f6f001048d9e947934582affbb7e"
+  },
+  "data/missions/a072c583_1579_11d5_834c_be80434fd920.fit": {
+    "source": "Exo_N4.FST > data/missions/a072c583_1579_11d5_834c_be80434fd920.fit",
+    "sha256": "463c6db04b40e7f94e1b665a419a12d15c6b2118f3016eddfb78916005076d19"
+  },
+  "data/missions/a072c584_1579_11d5_834c_be80434fd920.fit": {
+    "source": "Exo_N5.FST > data/missions/a072c584_1579_11d5_834c_be80434fd920.fit",
+    "sha256": "8a6a11c28467a5f7a64a8750389fdb57260576f4913f5c5d65be5492117ec923"
+  },
+  "data/missions/a40a2440_8064_11d4_9b42_d78597f9b24b.fit": {
+    "source": "TC0102.FST > data/missions/a40a2440_8064_11d4_9b42_d78597f9b24b.fit",
+    "sha256": "c4a2469b679ae71dda6d6652df9d5cb0e7293b1333d856b1c8e4707d6f09e916"
+  },
+  "data/missions/a57b5b37_fdb7_4a0a_a610_8bdbb0dc281c.fit": {
+    "source": "Gadaffii.FST > data/missions/a57b5b37_fdb7_4a0a_a610_8bdbb0dc281c.fit",
+    "sha256": "afa5ca946f3bb0de2087608c547df739e9e8a575be1652f488047862ff2e3022"
+  },
+  "data/missions/ac0cf82c_56c8_4610_8cc5_7a650b0acd95.fit": {
+    "source": "Arena2.FST > data/missions/ac0cf82c_56c8_4610_8cc5_7a650b0acd95.fit",
+    "sha256": "cc3434355e7ad48f4eb373a8eb8a9a32fbab97e0898c7aebdfc5903bd2b1aabf"
+  },
+  "data/missions/ac8c0960_4c9e_11d5_b342_db12d18613d0.fit": {
+    "source": "X_1_4_v4.FST > data/missions/ac8c0960_4c9e_11d5_b342_db12d18613d0.fit",
+    "sha256": "0c88ea89e99d68d83a3a21f2f079ba384c1de84b93a37cc5139e04fe1ee1b357"
+  },
+  "data/missions/acehunt.fit": {
+    "source": "MISSION.FST > data/missions/acehunt.fit",
+    "sha256": "facc8c0fe97cdc60fc6eaffc9cddf7cd83bd2f45bcc4b77651673bbf413872cd"
+  },
+  "data/missions/achilles.fit": {
+    "source": "MISSION.FST > data/missions/achilles.fit",
+    "sha256": "00ec0aabda2dd219b057d8ba2ae18bb9dd9b6985201cd3aa120993362aefa6fe"
+  },
+  "data/missions/ae160e40_6d2b_11d5_b342_9b660c8eb532.fit": {
+    "source": "X_3_2_F.FST > data/missions/ae160e40_6d2b_11d5_b342_9b660c8eb532.fit",
+    "sha256": "b46928dfd264d2c10eb38159cb0debb30ef9849ea782d5aaa6ca3d32a5c60b9d"
+  },
+  "data/missions/b2699ce0_e0d8_11d3_971b_543115c10f03.fit": {
+    "source": "zzDSCLeyland3.FST > data/missions/b2699ce0_e0d8_11d3_971b_543115c10f03.fit",
+    "sha256": "ee2fa50ecfa6d68074d6aad70ac44e33750a3d514ec83fe210e9c25783e14ed4"
+  },
+  "data/missions/b2dcda20_2948_11d5_b342_f00acd37e23c.fit": {
+    "source": "x_1_6_F.FST > data/missions/b2dcda20_2948_11d5_b342_f00acd37e23c.fit",
+    "sha256": "16caba90f53b7ed83b3b4f4b4c202a7e53bd34890475e0ef54e66808d390f48e"
+  },
+  "data/missions/b65589e0_c0c0_11d4_81aa_043804c10000.fit": {
+    "source": "OP1MIS1.FST > data/missions/b65589e0_c0c0_11d4_81aa_043804c10000.fit",
+    "sha256": "2335de5d74b77fab39d86ac39ca06a0a5ced5376962946e5912ed963cec83b20"
+  },
+  "data/missions/b6cae620_dda1_11d3_971b_e47c16c10000.fit": {
+    "source": "zzDSCLeyland2.FST > data/missions/b6cae620_dda1_11d3_971b_e47c16c10000.fit",
+    "sha256": "d7f0e88a481762351f842f7284d3e8bafa5aefecc16677607d5f9caceb3d6f26"
+  },
+  "data/missions/b7e097c0_7442_11d4_982c_95867b548426.fit": {
+    "source": "blop3m1a.FST > data/missions/b7e097c0_7442_11d4_982c_95867b548426.fit",
+    "sha256": "0762d374092bbbd3da3617cf6cd9588e8d84634e37dc4b7b755593e8ce84f73d"
+  },
+  "data/missions/bakwoods.fit": {
+    "source": "MISSION.FST > data/missions/bakwoods.fit",
+    "sha256": "7217a8416e6f6da745167036a6782081d4833c30a4d041bae377d82f791db34c"
+  },
+  "data/missions/bbf9faa0_e576_11d3_971b_647c16c10000.fit": {
+    "source": "zzDSCCorzinwa1.FST > data/missions/bbf9faa0_e576_11d3_971b_647c16c10000.fit",
+    "sha256": "c01a6393cc1c9a28ec78bc9f316d1fea59dad65962cf73c6c9ecd323e53d4db6"
+  },
+  "data/missions/bece9cc0_6ef9_11d3_8a2c_34060fc10190.fit": {
+    "source": "airstrik.FST > data/missions/bece9cc0_6ef9_11d3_8a2c_34060fc10190.fit",
+    "sha256": "0261c4bce5b99deeb7ea6f140e1eb754da14e8d07c3ca7c1f5ef5e33d581abec"
+  },
+  "data/missions/c1b86520_803b_11d4_834c_b8183407fa2b.fit": {
+    "source": "E_1_7.FST > data/missions/c1b86520_803b_11d4_834c_b8183407fa2b.fit",
+    "sha256": "f2293406bc7d5358aa5dd28d8201e6aef9b47fc6c6ced0a51fb1ca2ae2cf2da5"
+  },
+  "data/missions/c1b86522_803b_11d4_834c_b8183407fa2b.fit": {
+    "source": "E_1_10a.FST > data/missions/c1b86522_803b_11d4_834c_b8183407fa2b.fit",
+    "sha256": "797ca1b465210605016ca6a908193bb174db07e89351e821e6823b06262944b1"
+  },
+  "data/missions/c5e9a060_c249_11d3_9ad2_e617ea6c6c3c.fit": {
+    "source": "yankee22.FST > data/missions/c5e9a060_c249_11d3_9ad2_e617ea6c6c3c.fit",
+    "sha256": "05a5d7852f3f80617bbb5913bfffc894e984711669ebb8631099900f115131f4"
+  },
+  "data/missions/c6f349e0_8204_11d4_9b42_c755a386b638.fit": {
+    "source": "TC0104.FST > data/missions/c6f349e0_8204_11d4_9b42_c755a386b638.fit",
+    "sha256": "11da83db7134d558896fac47b7dab7217e003d32fb2510622bd136616f34fe44"
+  },
+  "data/missions/c873ba40_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_02.FST > data/missions/c873ba40_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "6e8167d89992e9d949a2dd7d7fc7efbfc344eb72634dce80940a90abcb674810"
+  },
+  "data/missions/c873ba41_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_03.FST > data/missions/c873ba41_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "3e431323e776413ae3d364839401626803f03bb154d7da78301fe4163ee6c154"
+  },
+  "data/missions/c873ba42_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_04.FST > data/missions/c873ba42_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "3d6232d99edb3a6635878d06947bb1424b7c195753e55d5b8672dbb93ec9a8d4"
+  },
+  "data/missions/c873ba43_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_05.FST > data/missions/c873ba43_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "aab605a6beda0d24d0a62592d8397dcdcfe9978e92707fd09a0ef014e91c7bfa"
+  },
+  "data/missions/c873ba44_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_06.FST > data/missions/c873ba44_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "cbbdebfee32b1358cee9342b376621672ede007eba6cae3d8835af3b55c944f2"
+  },
+  "data/missions/c873ba45_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_08.FST > data/missions/c873ba45_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "c86f127870855d1abfd34853cda7d0167cebbd57183436708dea12441d545edb"
+  },
+  "data/missions/c873ba46_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_09.FST > data/missions/c873ba46_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "14a3d00dc951d63479ac40b3027ed82c995df24a0aab50db6d8fffb464a59b44"
+  },
+  "data/missions/c873ba48_b00c_11d3_a431_e7e18c385069.fit": {
+    "source": "2nd_Refusal_War-P_12.FST > data/missions/c873ba48_b00c_11d3_a431_e7e18c385069.fit",
+    "sha256": "0b3c9455056cf19a5cc5259ed26604f6464acab85cc0cd0d33c7c7649cce363d"
+  },
+  "data/missions/c8ad2060_bc03_11d4_81aa_243804c10000.fit": {
+    "source": "OP4MIS2.FST > data/missions/c8ad2060_bc03_11d4_81aa_243804c10000.fit",
+    "sha256": "99c405900c524cabdb7712d4737d16a31c8422446d36918b6bab8ca9ab34d210"
+  },
+  "data/missions/c8d22770_db7d_463f_8e1a_31a3e8bcee8e.fit": {
+    "source": "ThreeDM.FST > data/missions/c8d22770_db7d_463f_8e1a_31a3e8bcee8e.fit",
+    "sha256": "6b43741311fcb038676b5620dce7ff976481a5ff7e3d287c51151e7d1cc686c4"
+  },
+  "data/missions/c9ec7eeb_5f57_4088_bc65_728b7cc55039.fit": {
+    "source": "XRayO1M5.FST > data/missions/c9ec7eeb_5f57_4088_bc65_728b7cc55039.fit",
+    "sha256": "245442b3345b4fb2ceb426257eeec5d1ee1a7804c156032054e2ea78c22d085c"
+  },
+  "data/missions/caldera.fit": {
+    "source": "MISSION.FST > data/missions/caldera.fit",
+    "sha256": "4c4e517094c5a6dcd82a7c0f8424465957acb07131f7397410cc466bab8d3081"
+  },
+  "data/missions/captisld.fit": {
+    "source": "MISSION.FST > data/missions/captisld.fit",
+    "sha256": "47cb41c61538f99ce6f9e6a47323f12841c27af36f92e95c5729684527c0509f"
+  },
+  "data/missions/cb859ea1_6efd_11d4_982c_93a448bba03e.fit": {
+    "source": "blop2m2.FST > data/missions/cb859ea1_6efd_11d4_982c_93a448bba03e.fit",
+    "sha256": "2214f2c4aa956568d312b7a63e75d8ebc8ec2fb87dca985c9931695b2f5bae12"
+  },
+  "data/missions/cf31d960_322f_11d5_b342_e2971f4ee53b.fit": {
+    "source": "Nile_v6.FST > data/missions/cf31d960_322f_11d5_b342_e2971f4ee53b.fit",
+    "sha256": "9cb2c12e907c47fd5c95687bea87934d2f063bb1d575639b644fc67ed9dc45f3"
+  },
+  "data/missions/d1ca127a_28d5_4bdf_8e3a_dc09c691f4e0.fit": {
+    "source": "Capisld2.FST > data/missions/d1ca127a_28d5_4bdf_8e3a_dc09c691f4e0.fit",
+    "sha256": "40227b9cc0e85ab33f0b83bafeaf175f746686422688253aa32db53bb0519350"
+  },
+  "data/missions/d1cc6040_c05d_11d3_9ad2_e07fdbf75f3c.fit": {
+    "source": "yankee21.FST > data/missions/d1cc6040_c05d_11d3_9ad2_e07fdbf75f3c.fit",
+    "sha256": "e4a4d7449fa98e74cdf7e79bd6d9d56a93597fff9679d162a2f34fe98f130c31"
+  },
+  "data/missions/d2637d71_6847_4340_b197_7e0704e85933.fit": {
+    "source": "LakeOfAzura.FST > data/missions/d2637d71_6847_4340_b197_7e0704e85933.fit",
+    "sha256": "49a3a9a2c6a938cd1633c61cce844c9ef3dcb0f0d45c829ac760e6ac10d5512d"
+  },
+  "data/missions/dbbe14f9_692d_447e_a8fa_fc7d365ed15d.fit": {
+    "source": "XRayO1M1.FST > data/missions/dbbe14f9_692d_447e_a8fa_fc7d365ed15d.fit",
+    "sha256": "5d3a6652c4716579e8e180ab1be0bcc7666a27efaa8cf95062240ac460b8dd8c"
+  },
+  "data/missions/dbbe14f9_692d_447e_a8fa_fc7d365ed15d.txt": {
+    "source": "00_MUpdate.fst > data/missions/dbbe14f9_692d_447e_a8fa_fc7d365ed15d.txt",
+    "sha256": "bf164f8c270a825f151dd7f494ea58bc345f80240556c8bfd43a9b7a382cb750"
+  },
+  "data/missions/dc954600_0c7b_11d7_9866_444553540000.fit": {
+    "source": "MomboIslandBrawl.FST > data/missions/dc954600_0c7b_11d7_9866_444553540000.fit",
+    "sha256": "31d1a1b8e85acb0c5211e113d9e0e1850d6d7dc755e2b5b939dfb64adbe06c7d"
+  },
+  "data/missions/dccbf920_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop1m3a.FST > data/missions/dccbf920_7439_11d4_982c_95867b548426.fit",
+    "sha256": "f5594fdbd55873b208ae03eff0ca0d0cd5bd3fdd69012886f916c2832bec28d2"
+  },
+  "data/missions/dccbf921_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop2m3a.FST > data/missions/dccbf921_7439_11d4_982c_95867b548426.fit",
+    "sha256": "0bb46fe323c0c1f60a12836e890969d1e941a4bd83c2c88a9a7ddc93733fbd3e"
+  },
+  "data/missions/dccbf922_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop2m1a.FST > data/missions/dccbf922_7439_11d4_982c_95867b548426.fit",
+    "sha256": "546a3394bccbe471928b89f5e4994320b783a80f3b0347077cb3fb0757c8e9f8"
+  },
+  "data/missions/dccbf923_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop2m4a.FST > data/missions/dccbf923_7439_11d4_982c_95867b548426.fit",
+    "sha256": "1e57b5af749df215c90a3da353536422600cf492dc59c9b562e7318d23850289"
+  },
+  "data/missions/dccbf925_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop3m2a.FST > data/missions/dccbf925_7439_11d4_982c_95867b548426.fit",
+    "sha256": "94f60d5601792b7a35b70ea42e915db392cf1d32926878f17f3d167569065320"
+  },
+  "data/missions/dccbf926_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop1m1a.FST > data/missions/dccbf926_7439_11d4_982c_95867b548426.fit",
+    "sha256": "dfa309e97941f9ddd8686275ad44bfd8dc3824358a4671325236ad4c580370e2"
+  },
+  "data/missions/dccbf927_7439_11d4_982c_95867b548426.fit": {
+    "source": "blop1m2a.FST > data/missions/dccbf927_7439_11d4_982c_95867b548426.fit",
+    "sha256": "06137b1b120ad85c871913f556d3053b72db6fdcaec53ec9d93b763031652a88"
+  },
+  "data/missions/dd075c05_cd27_446e_9ee7_7944d0de2ddc.fit": {
+    "source": "StrHold2.FST > data/missions/dd075c05_cd27_446e_9ee7_7944d0de2ddc.fit",
+    "sha256": "919b19795ac92d4fb927f892de7fce5425918a85a1d122cb3d7db00213045ee1"
+  },
+  "data/missions/df02cdc0_2be3_4696_9956_5f9d97e73bcb.fit": {
+    "source": "OmegaFortress.FST > data/missions/df02cdc0_2be3_4696_9956_5f9d97e73bcb.fit",
+    "sha256": "bfd703bf176bd83f717189507431ebade0e54d27f8effbea985afff524e30a7c"
+  },
+  "data/missions/dvalley.fit": {
+    "source": "MISSION.FST > data/missions/dvalley.fit",
+    "sha256": "7ebaead772386b200db46f5e6dbce4014a2b554e07291ea98deb94e5929da37a"
+  },
+  "data/missions/e3806ba8_30d7_41bc_b221_c9c2d03d2a66.fit": {
+    "source": "DoomIsle.FST > data/missions/e3806ba8_30d7_41bc_b221_c9c2d03d2a66.fit",
+    "sha256": "a87dd469ff115c8d842d4e85c0be68248870f24bf891927c472483ef02795e31"
+  },
+  "data/missions/e3_0101.fit": {
+    "source": "MISSION.FST > data/missions/e3_0101.fit",
+    "sha256": "282eab7d412a7860ac14453dfd9b2f90fde04ba5d1b1ae0376c383b9a27fe3b1"
+  },
+  "data/missions/e3_0101a.fit": {
+    "source": "MISSION.FST > data/missions/e3_0101a.fit",
+    "sha256": "60bda222ecde23c109dcc1fa69a8321472823ecd2769f9b6335ab2db4a0f6eb9"
+  },
+  "data/missions/e3_0203.fit": {
+    "source": "MISSION.FST > data/missions/e3_0203.fit",
+    "sha256": "fa48d36ca071feb54212f9ab8f5b2b46ff4df23fa111717015b9c45592467d03"
+  },
+  "data/missions/e54d1527_acc3_43db_9396_e99b6c3077f6.fit": {
+    "source": "Op5M3V7.FST > data/missions/e54d1527_acc3_43db_9396_e99b6c3077f6.fit",
+    "sha256": "427ff659f5df24d7390b84c941d49935cedca368abf9bd5b3bb76f3fd399f0c7"
+  },
+  "data/missions/e58139c2_5b36_11d4_8cbc_0080ad7423dd.fit": {
+    "source": "Graduat3.FST > data/missions/e58139c2_5b36_11d4_8cbc_0080ad7423dd.fit",
+    "sha256": "09348243d9c41be9e74f8f4c256c5a164c9966501814b4429a1778841af92ad1"
+  },
+  "data/missions/e62a7423_a9a3_42ab_b42c_a20f87da47fc.fit": {
+    "source": "shoogun1.FST > data/missions/e62a7423_a9a3_42ab_b42c_a20f87da47fc.fit",
+    "sha256": "dccfafa395b62f181e709a4ce342733c64f704eff6782cffa481d66aec738bb1"
+  },
+  "data/missions/e8090160_854c_11d4_9b42_be81c27d97e8.fit": {
+    "source": "00_MUpdate.fst > data/missions/e8090160_854c_11d4_9b42_be81c27d97e8.fit",
+    "sha256": "322852055e8629df386abb94a9fefae2a943616288e5eb44631935bdd29741a2"
+  },
+  "data/missions/e96bdd63_8ca1_438c_9ba5_7c0b0d5bd2bc.fit": {
+    "source": "RDvalley.FST > data/missions/e96bdd63_8ca1_438c_9ba5_7c0b0d5bd2bc.fit",
+    "sha256": "e31da1d2a15581717657bd2d8363fde684fd0116c9d2cfab283ae3a1ba8d6175"
+  },
+  "data/missions/ec9c0a40_ad04_11d3_9ad2_ee3f0ade1d39.fit": {
+    "source": "yankee16.FST > data/missions/ec9c0a40_ad04_11d3_9ad2_ee3f0ade1d39.fit",
+    "sha256": "1763d93fe8392905a2ed62f73f8ec03a170f05daaf1596e166a1eb77b62fb00e"
+  },
+  "data/missions/ecabb275_68d7_49b1_98c1_b9f3d1fe9749.fit": {
+    "source": "XrayO1M2.FST > data/missions/ecabb275_68d7_49b1_98c1_b9f3d1fe9749.fit",
+    "sha256": "74ab760ff8a5fdc471231cf51018ab8b61aa5ef4acd5d995bb5af0925aa586f5"
+  },
+  "data/missions/ecabb275_68d7_49b1_98c1_b9f3d1fe9749.txt": {
+    "source": "00_MUpdate.fst > data/missions/ecabb275_68d7_49b1_98c1_b9f3d1fe9749.txt",
+    "sha256": "cf902b8a9ceb6c8ef603c935d54fd7c057e027ebc77a62f61cca87601c005a0e"
+  },
+  "data/missions/ef8f0600_5e9a_11d5_9bc5_953cb0b6e42b.fit": {
+    "source": "XRAYop4mis3V2a.FST > data/missions/ef8f0600_5e9a_11d5_9bc5_953cb0b6e42b.fit",
+    "sha256": "50ef36dc08571c4efa2e322187f38cab4cd8b1117e96fc92c7733accc920a60a"
+  },
+  "data/missions/ef908702_7976_4241_b5c0_6063149ff5ce.fit": {
+    "source": "XRAYO3M5v1.FST > data/missions/ef908702_7976_4241_b5c0_6063149ff5ce.fit",
+    "sha256": "f760068e0da343593d0e94223757f6d92574386de283dab73335f24992820d01"
+  },
+  "data/missions/efdcca00_0198_11d7_8da7_0010b54bba60.fit": {
+    "source": "CheZemap.FST > data/missions/efdcca00_0198_11d7_8da7_0010b54bba60.fit",
+    "sha256": "05cf3ce65997bbf8ef615c6627c4220ae85053157d77dc4b893144332be713fe"
+  },
+  "data/missions/f2681240_c936_11d3_9ad2_9940919e7147.fit": {
+    "source": "yankee23.FST > data/missions/f2681240_c936_11d3_9ad2_9940919e7147.fit",
+    "sha256": "4f1217810f14b8160a10274f0cf3dc7671c38787f611199918b53226bd1ab2a4"
+  },
+  "data/missions/f31fd840_69f9_11d3_8168_dc960cc10000.fit": {
+    "source": "MW3_1_1.FST > data/missions/f31fd840_69f9_11d3_8168_dc960cc10000.fit",
+    "sha256": "e164c5b79f444fe0d930fc08e8d1ecd0340cc4d43bb0a1582cca2380fd724f64"
+  },
+  "data/missions/f35de5c0_b302_11d3_a431_d73ce0ce657b.fit": {
+    "source": "2nd_Refusal_War-P_07.FST > data/missions/f35de5c0_b302_11d3_a431_d73ce0ce657b.fit",
+    "sha256": "4ce505cb7d5dd097479aea00fda87baa9caae9f1552b979d8779b09b248640b4"
+  },
+  "data/missions/f35de5c1_b302_11d3_a431_d73ce0ce657b.fit": {
+    "source": "2nd_Refusal_War-P_10.FST > data/missions/f35de5c1_b302_11d3_a431_d73ce0ce657b.fit",
+    "sha256": "93222b35e3efd8bfd3792a517a4fdb9c4a258a2302bcb84005bd0e23c3be040d"
+  },
+  "data/missions/f64f9d00_105b_11d7_8da7_0010b54bba60.fit": {
+    "source": "CheeseDM.FST > data/missions/f64f9d00_105b_11d7_8da7_0010b54bba60.fit",
+    "sha256": "fe7bebe60b6e1cfeb66061b8a288e7e669f493d5403e140d210dfcb4c4078865"
+  },
+  "data/missions/f7688600_806d_11d4_9b42_d78597f9b24b.fit": {
+    "source": "TC0103.FST > data/missions/f7688600_806d_11d4_9b42_d78597f9b24b.fit",
+    "sha256": "ed338ce8e9fdfe041c3da95368c72b277e8a581cf215b8b6cfbe8aaf91a0c75b"
+  },
+  "data/missions/f7d56d09_adb9_4e04_8615_72a5cfc24547.fit": {
+    "source": "XRAYO4M6vFINAL.FST > data/missions/f7d56d09_adb9_4e04_8615_72a5cfc24547.fit",
+    "sha256": "f576fb0a69e289766512c776e6270f23a9c990d471c7283b7ea3af7d7ba7442f"
+  },
+  "data/missions/fddd428f_a707_4806_a5a3_2d4b8a3f7055.fit": {
+    "source": "shoogun3.FST > data/missions/fddd428f_a707_4806_a5a3_2d4b8a3f7055.fit",
+    "sha256": "b948b78e6eff8973fccc9ffad055b5800771eed9c2ebe6388452e99ae302b9d3"
+  },
+  "data/missions/fe068cc0_8471_11d4_9b42_f06b18cfbed1.fit": {
+    "source": "TC0303.FST > data/missions/fe068cc0_8471_11d4_9b42_f06b18cfbed1.fit",
+    "sha256": "6e7cfa3bb80d36e8c86dad9f108f3787cf727719dee48a29c855b315284561f2"
+  },
+  "data/missions/fef16ec0_708e_11d5_834c_ee5b5a65e320.fit": {
+    "source": "Exo1_8b.FST > data/missions/fef16ec0_708e_11d5_834c_ee5b5a65e320.fit",
+    "sha256": "ffabc207c6d16f5ed4873e3b25a248634f2c5a702bd6377c9e520af3703dd850"
+  },
+  "data/missions/hvrdmmt.fit": {
+    "source": "MISSION.FST > data/missions/hvrdmmt.fit",
+    "sha256": "ac4cbbc8c0a28a6666569d57f3c61b57634ce3fd3f755d3e4468908a327e399b"
+  },
+  "data/missions/kingisle.fit": {
+    "source": "MISSION.FST > data/missions/kingisle.fit",
+    "sha256": "e31eacc381394324a734ca8080e5f1060e4a6c17322cbe42e361ca0dbb265116"
+  },
+  "data/missions/mcx0101.fit": {
+    "source": "MISSION.FST > data/missions/mcx0101.fit",
+    "sha256": "8f5b8ba41b2b0ee248cb3f593d0a1064ed182be2ae65e3a0bcf1f1f2b71e6122"
+  },
+  "data/missions/mcx0102.fit": {
+    "source": "MISSION.FST > data/missions/mcx0102.fit",
+    "sha256": "f6d2e2654b9b1d4ed3b5a330b1c3ba3857771aaa2b931c86b47e0bde057bd973"
+  },
+  "data/missions/mcx0103.fit": {
+    "source": "MISSION.FST > data/missions/mcx0103.fit",
+    "sha256": "3e00d814c112b04a6e75057940f799ff0daa2f5f975fc51b1f838f212c449955"
+  },
+  "data/missions/mcx0104.fit": {
+    "source": "MISSION.FST > data/missions/mcx0104.fit",
+    "sha256": "499d7a61b0efa61b14bca841b9734184346a41855917aa7ba82acfcf4afaac5d"
+  },
+  "data/missions/mcx0201.fit": {
+    "source": "MISSION.FST > data/missions/mcx0201.fit",
+    "sha256": "6a87c1d5d8dfe09988f21f57cb7ffb6650eb67915896d98b2d1a2426274dad6c"
+  },
+  "data/missions/mcx0202.fit": {
+    "source": "MISSION.FST > data/missions/mcx0202.fit",
+    "sha256": "6b6990eb60e7e3eb36f7b0a37097d1d95a16b284d80d3e7b3de0d45894afd16a"
+  },
+  "data/missions/mcx0203.fit": {
+    "source": "MISSION.FST > data/missions/mcx0203.fit",
+    "sha256": "347db2418122af0a2fcfd41205483c19868b7d177db27660ad7c5d2599f95b59"
+  },
+  "data/missions/mcx0204.fit": {
+    "source": "MISSION.FST > data/missions/mcx0204.fit",
+    "sha256": "74b2dd5a14f592c73fa8cb570fc3281626f52946b78c670c8b77c89ce7767d59"
+  },
+  "data/missions/mcx0301.fit": {
+    "source": "MISSION.FST > data/missions/mcx0301.fit",
+    "sha256": "a4598e069648d6a25a16e8f8ff55d5d18e62e5fcb7a150d63c5ce5ca931372dc"
+  },
+  "data/missions/mcx0302.fit": {
+    "source": "MISSION.FST > data/missions/mcx0302.fit",
+    "sha256": "6e623cdad4e850eaaae53fde6f2129523a54d3bfc99a4f357012e1bf80cc917f"
+  },
+  "data/missions/mcx0303.fit": {
+    "source": "MISSION.FST > data/missions/mcx0303.fit",
+    "sha256": "8a3ddabee873fe04fe5c35d32dccf099ad83a533b786d424b6118a5cff6a56b8"
+  },
+  "data/missions/mcx0304.fit": {
+    "source": "MISSION.FST > data/missions/mcx0304.fit",
+    "sha256": "22ea470c24956fcda2d66e376245589d16ec3ea47bde0c8d3a94091390e760bd"
+  },
+  "data/missions/mcxs0401.fit": {
+    "source": "MISSION.FST > data/missions/mcxs0401.fit",
+    "sha256": "9aaf78647a1dcae90a4ca278d326f5d19dfbfb9eceb68f5160bd4035f7241826"
+  },
+  "data/missions/mcxs0402.fit": {
+    "source": "MISSION.FST > data/missions/mcxs0402.fit",
+    "sha256": "b4799a6050c595bb240d90004ecac4be709950644e182ea6e9359108e306f414"
+  },
+  "data/missions/mis0101.fit": {
+    "source": "MISSION.FST > data/missions/mis0101.fit",
+    "sha256": "a6d4ae5d0c5338caf300ce9ae67308f5cc1883cf362cf2e092f1c1170c6f933f"
+  },
+  "data/missions/mis0101c.fit": {
+    "source": "MISSION.FST > data/missions/mis0101c.fit",
+    "sha256": "765868a6f5ca4a654c09199cf5446034142e6dc5a8790c4f2d867bb3d354c5af"
+  },
+  "data/missions/mis0101n.fit": {
+    "source": "MISSION.FST > data/missions/mis0101n.fit",
+    "sha256": "ae833858b766a55c855f19436085a410eb1f0d527ce01700fb7a6eccf2430005"
+  },
+  "data/missions/mis0101s.fit": {
+    "source": "MISSION.FST > data/missions/mis0101s.fit",
+    "sha256": "03942cf0f5393767ea526e62dcb60bfdf4c9f95d6f73f65ba733d2b93e3eabbb"
+  },
+  "data/missions/mis0102.fit": {
+    "source": "MISSION.FST > data/missions/mis0102.fit",
+    "sha256": "0a9035f1803dbed32b807046f183ac26cff20b29cf4f166d6f8823fe65c62164"
+  },
+  "data/missions/mis0103.fit": {
+    "source": "MISSION.FST > data/missions/mis0103.fit",
+    "sha256": "310c33459154bc890685d167952d07e3c74f6d7b2cc0c65ee57885996655e5c8"
+  },
+  "data/missions/mis0104.fit": {
+    "source": "MISSION.FST > data/missions/mis0104.fit",
+    "sha256": "26c169a28f26e399968b38f2087f653ccc558a9c410a87d7cd2957b22c4efc87"
+  },
+  "data/missions/mis0105.fit": {
+    "source": "MISSION.FST > data/missions/mis0105.fit",
+    "sha256": "d503a4bb534a773faec42396a1d2d62dfefb4e89f310ff79775c9cf42fd69f90"
+  },
+  "data/missions/mis0106.fit": {
+    "source": "MISSION.FST > data/missions/mis0106.fit",
+    "sha256": "4ca838f354bfb2d2d06282777b5a84fffa748e2374ecccfc29e8091267d8aa54"
+  },
+  "data/missions/mis0201.fit": {
+    "source": "MISSION.FST > data/missions/mis0201.fit",
+    "sha256": "41b92d4af9142f48a31a0fb0a79a55dae9686f9ccfca8322497cff55ebf52829"
+  },
+  "data/missions/mis0202.fit": {
+    "source": "MISSION.FST > data/missions/mis0202.fit",
+    "sha256": "519453de67e8eeda3b6f77351e7d51bb306ad19b9b45dd03206e12c0fc4eea4e"
+  },
+  "data/missions/mis0203.fit": {
+    "source": "MISSION.FST > data/missions/mis0203.fit",
+    "sha256": "fdc9d7b70cf2f8dbab20d42289f0055ea1419c5565a35e3ab80d3981ad9adb76"
+  },
+  "data/missions/mis0204.fit": {
+    "source": "MISSION.FST > data/missions/mis0204.fit",
+    "sha256": "52f18ad6ca111f6035943286658252622d02fbbbcfa6d4e715e276ab6696a952"
+  },
+  "data/missions/mis0205.fit": {
+    "source": "MISSION.FST > data/missions/mis0205.fit",
+    "sha256": "77458aeaf32fe29d6050fc01bad8458bcf5292e72d90292dd41d5efc226d036c"
+  },
+  "data/missions/mis0206.fit": {
+    "source": "MISSION.FST > data/missions/mis0206.fit",
+    "sha256": "f508730fe7ffa18ff28d5faf41b785ddbf9a869d66842492ab7dac368750c0e5"
+  },
+  "data/missions/mis0301.fit": {
+    "source": "MISSION.FST > data/missions/mis0301.fit",
+    "sha256": "ab8da4035be5b4c632325a675e3a6d26c061dd0d44ba9da756455e1bf1c07508"
+  },
+  "data/missions/mis0302.fit": {
+    "source": "MISSION.FST > data/missions/mis0302.fit",
+    "sha256": "9e73ee4470c4912596e7a325b931fb0b82f5000209e395eb3ea8c27bcff4c7f2"
+  },
+  "data/missions/mis0303.fit": {
+    "source": "MISSION.FST > data/missions/mis0303.fit",
+    "sha256": "698a23253dcbe74cb0705a003ec513cf7278c5556184606af24c67a82df0a4f7"
+  },
+  "data/missions/mis0304.fit": {
+    "source": "MISSION.FST > data/missions/mis0304.fit",
+    "sha256": "85d97bd4aa5f482a76b152eae3128812b9c0311aeb2e9ba741dd9043ee897bb3"
+  },
+  "data/missions/mis0305.fit": {
+    "source": "MISSION.FST > data/missions/mis0305.fit",
+    "sha256": "ae7228cc5ad49f64600abc73365fb6067dea774f9a26ee8670968bd5aa6f5bca"
+  },
+  "data/missions/mis0306.fit": {
+    "source": "MISSION.FST > data/missions/mis0306.fit",
+    "sha256": "4b00a8820e98f68e64b99dbabec5ca47f8ad2b976683ff5add5d3ebdba3993f3"
+  },
+  "data/missions/mis0401.fit": {
+    "source": "MISSION.FST > data/missions/mis0401.fit",
+    "sha256": "ecab308aa069def8a879353b9f1ea3b207f86a9ec1b6b79147d296efbe52ee30"
+  },
+  "data/missions/mis0402.fit": {
+    "source": "MISSION.FST > data/missions/mis0402.fit",
+    "sha256": "4353a1d23a9e7d2db3b8541d69fccd7eb6785114f06fc0ca278ca063ad036d34"
+  },
+  "data/missions/mis0403.fit": {
+    "source": "MISSION.FST > data/missions/mis0403.fit",
+    "sha256": "6b71e6640ab005e19c0ed98756d57c0bb6e8a69cde54ac85ae41a766df6c3aed"
+  },
+  "data/missions/mis0403c.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c.fit",
+    "sha256": "d427e526b68a9501a0e1390979c10299a429c6929363c4f53d3791a2be5251b7"
+  },
+  "data/missions/mis0403c1_3p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c1_3p.fit",
+    "sha256": "41ed9f646ae9509bf9768572c578e3ba8062815c1cc2bf6fb2519fbd5540232e"
+  },
+  "data/missions/mis0403c1_5p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c1_5p.fit",
+    "sha256": "3685386e021e2330eff55e8157bb10e1598f687fd6a7514f118e7a49d89144f4"
+  },
+  "data/missions/mis0403c2_3p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c2_3p.fit",
+    "sha256": "9b5685f3be2ea110b843acca3723205175d24dd8b4fb67fae370ffdfb1652c86"
+  },
+  "data/missions/mis0403c2_5p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c2_5p.fit",
+    "sha256": "96319dfddaff3649866858b319c586a3fe7bd04c973f2f143719f5265fbe2a04"
+  },
+  "data/missions/mis0403c3_5p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c3_5p.fit",
+    "sha256": "2f7125854683e199afac844d5a295649ea50fcc704d3a7888149777f5126148b"
+  },
+  "data/missions/mis0403c4_5p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c4_5p.fit",
+    "sha256": "b3717eb91a00e0e4346a2f7187116faa92f76b89e6529d8f1f49c4252647f594"
+  },
+  "data/missions/mis0403c_2p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403c_2p.fit",
+    "sha256": "c6646868c0c7bde758ff74bbbf69ef26d8338e6f982ec996e8e499e970a50ebf"
+  },
+  "data/missions/mis0403mp.fit": {
+    "source": "MISSION.FST > data/missions/mis0403mp.fit",
+    "sha256": "b5925d170c523d30fb763cb2f0c1d46ca75a8331709c7416c7148c834e2c9bc5"
+  },
+  "data/missions/mis0403s.fit": {
+    "source": "MISSION.FST > data/missions/mis0403s.fit",
+    "sha256": "72f0b0cd0bb0e9579220622c0c4860f3a0a314530eb49c507f5c42bc1984fa5e"
+  },
+  "data/missions/mis0403s_2p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403s_2p.fit",
+    "sha256": "f8ff2d5b768cba4b6599a9dd2e03fd9e9889278efbf1c139ca5db755ebc4d2c3"
+  },
+  "data/missions/mis0403s_3p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403s_3p.fit",
+    "sha256": "ed30ff8b47d158447ecff79aafb9648004cc518c06c2ded967a7b49fdfce6871"
+  },
+  "data/missions/mis0403s_5p.fit": {
+    "source": "MISSION.FST > data/missions/mis0403s_5p.fit",
+    "sha256": "44390fc68c45a4dd964fb60564f41f6b7a2627fb478cc02cb05b6dedf4379334"
+  },
+  "data/missions/mis0404.fit": {
+    "source": "MISSION.FST > data/missions/mis0404.fit",
+    "sha256": "b439236d62f06500a42ae6b86d4345c9280cd3bebe6f4bf09b552a36f62f79ff"
+  },
+  "data/missions/mis0405.fit": {
+    "source": "MISSION.FST > data/missions/mis0405.fit",
+    "sha256": "6b214de6dcd8a88c363cc8cc4f0728067711cd39aff6bcfa996179398d41f2c4"
+  },
+  "data/missions/mis0406.fit": {
+    "source": "MISSION.FST > data/missions/mis0406.fit",
+    "sha256": "88610aae953a6b4f2bab888c16c682a3c8235da6cbbcc410f652fa9217d674d6"
+  },
+  "data/missions/mis0501.fit": {
+    "source": "MISSION.FST > data/missions/mis0501.fit",
+    "sha256": "fb180db353aa976061b110957ceff126e22fd887cd32713e4983586408bee36e"
+  },
+  "data/missions/mis0502.fit": {
+    "source": "MISSION.FST > data/missions/mis0502.fit",
+    "sha256": "168ccf8d8c28aa7c00b681da9454826823552a3391fb0c04fa2707f8a8d9fb74"
+  },
+  "data/missions/mis0503.fit": {
+    "source": "MISSION.FST > data/missions/mis0503.fit",
+    "sha256": "21c0776eb157c904c23f1837be8e6f659e94f688a13e0a9ba5ec0c787cc271ec"
+  },
+  "data/missions/mis0504.fit": {
+    "source": "MISSION.FST > data/missions/mis0504.fit",
+    "sha256": "d4b885aa4c96d5e53894415795b9679acaea6f5478bb9e6f57c6603a8edf006e"
+  },
+  "data/missions/mis0505.fit": {
+    "source": "MISSION.FST > data/missions/mis0505.fit",
+    "sha256": "facfc9a49f70740de407e63dd3406f6e8337d5d7f3505259de5245a0f7798779"
+  },
+  "data/missions/mis0506.fit": {
+    "source": "MISSION.FST > data/missions/mis0506.fit",
+    "sha256": "af1c38bd23992cc92f600ecced4e64e7fc352421a666e310fc47b6c2419650ab"
+  },
+  "data/missions/mis0507.fit": {
+    "source": "MISSION.FST > data/missions/mis0507.fit",
+    "sha256": "4edf51fce203160ae486cd5a858b6974d7e207717a4001222144d1fa7e23964b"
+  },
+  "data/missions/mis0801.fit": {
+    "source": "MISSION.FST > data/missions/mis0801.fit",
+    "sha256": "4a11cf20b516872a5b97c163042e1df295a0ffbd6886d5a1959b18fb376fa337"
+  },
+  "data/missions/mise303.fit": {
+    "source": "MISSION.FST > data/missions/mise303.fit",
+    "sha256": "56810b5beb72924eb11c2c63728e9a2bc850cafc4e98906785de634f9fc7d6d8"
+  },
+  "data/missions/mousetrp.fit": {
+    "source": "MISSION.FST > data/missions/mousetrp.fit",
+    "sha256": "a3345def50de6bc8e9efc34936cbf4bb21ce93780ab077329d9633f6230a7364"
+  },
+  "data/missions/mp0304.fit": {
+    "source": "MISSION.FST > data/missions/mp0304.fit",
+    "sha256": "3a98745be9953c97ac89342c7c36de5d0eda3d553d19be8aacc2b6962326a146"
+  },
+  "data/missions/mp0701.fit": {
+    "source": "MISSION.FST > data/missions/mp0701.fit",
+    "sha256": "629aaadef9c55f7a1bfe4ce109dc28e65c65475e4eb4efb459e896783e965900"
+  },
+  "data/missions/mp0702.fit": {
+    "source": "MISSION.FST > data/missions/mp0702.fit",
+    "sha256": "cf59fa61c56535a71d6eafc741400d824ee03ce684bbf8588677dc62d963dd5f"
+  },
+  "data/missions/mp0703.fit": {
+    "source": "MISSION.FST > data/missions/mp0703.fit",
+    "sha256": "be851b341d3bc3187d71a41b07694ecd4796f3b136f04ce7061e8440ce789fd5"
+  },
+  "data/missions/mp0705.fit": {
+    "source": "MISSION.FST > data/missions/mp0705.fit",
+    "sha256": "07ebf691f8d0cc9a1af75994746f1eff23e614547f32f19974f06a45b7e9e736"
+  },
+  "data/missions/mp0706.fit": {
+    "source": "MISSION.FST > data/missions/mp0706.fit",
+    "sha256": "cc54b83fe02d9b2ae6e175890289c779ae21fd8173397d7d7707ef4cf5f5ac67"
+  },
+  "data/missions/mp0707.fit": {
+    "source": "MISSION.FST > data/missions/mp0707.fit",
+    "sha256": "2a312c730bbd37a226e2e2ec35ee567e91d91b682798f25369f46619b673c3b2"
+  },
+  "data/missions/mp0708.fit": {
+    "source": "MISSION.FST > data/missions/mp0708.fit",
+    "sha256": "a92b6b3f29e01bafca8ae2b92b3d69841cf84e2e7cec45542251f2652e6d5d92"
+  },
+  "data/missions/mp0709.fit": {
+    "source": "MISSION.FST > data/missions/mp0709.fit",
+    "sha256": "2d87ad41bbb879873fc573fd0670a8b2c314422820dd49673c18ea5eb85ac272"
+  },
+  "data/missions/mp0712.fit": {
+    "source": "MISSION.FST > data/missions/mp0712.fit",
+    "sha256": "c0dbd5b9ce4b72ab2f4c2e300e27da63152ffb59e22e5d8b5cf4ba0a7c97af5f"
+  },
+  "data/missions/mp0714.fit": {
+    "source": "MISSION.FST > data/missions/mp0714.fit",
+    "sha256": "bbb84f1d9d24dc49e4ba495dc44b607af41fd5de8c847bf4c47d61ee5f232254"
+  },
+  "data/missions/mp0715.fit": {
+    "source": "MISSION.FST > data/missions/mp0715.fit",
+    "sha256": "f527be3e18dd1ce59b6c71d78a9b7107f9f43ca0a09e02c7c465c0fe3b8e6a5f"
+  },
+  "data/missions/mp0716.fit": {
+    "source": "MISSION.FST > data/missions/mp0716.fit",
+    "sha256": "4c0d5abed0d50ed251bbb22837bf53ba15daa9a784410d8758a0e9140375180d"
+  },
+  "data/missions/mp0718.fit": {
+    "source": "MISSION.FST > data/missions/mp0718.fit",
+    "sha256": "4f32fdb07ff1de51d88c05aef7c7d33b4cfd52b8d2f1d64b012f60058180d259"
+  },
+  "data/missions/mp0719.fit": {
+    "source": "MISSION.FST > data/missions/mp0719.fit",
+    "sha256": "60da5c649e71c75f2ea1b0055e33f5e251e6243b04f3b4ea33c64730605cab99"
+  },
+  "data/missions/mp0720.fit": {
+    "source": "MISSION.FST > data/missions/mp0720.fit",
+    "sha256": "86f6036e9c1e6b66d665ac61f97fab7fd50ed821b5898ece26f99b6817f6d2d3"
+  },
+  "data/missions/mp0721.fit": {
+    "source": "MISSION.FST > data/missions/mp0721.fit",
+    "sha256": "b25913f278cd37d9e6ae2ba57e17bee9f42d71487ab573abf713db374932240b"
+  },
+  "data/missions/mp0722.fit": {
+    "source": "MISSION.FST > data/missions/mp0722.fit",
+    "sha256": "d1a4831ba3bc0d91dac88ceb19e94424756d625f273967bad47124030cbe1982"
+  },
+  "data/missions/mp0723.fit": {
+    "source": "MISSION.FST > data/missions/mp0723.fit",
+    "sha256": "a70f3e2b63ae527a509544cdb46a4bbd2ce427196b9a261390b5b17c0139eb88"
+  },
+  "data/missions/mp0725.fit": {
+    "source": "MISSION.FST > data/missions/mp0725.fit",
+    "sha256": "2ca9cf97efee16ddddea64a04c7a024772bf00ac6f953851ca7c9b5198171433"
+  },
+  "data/missions/mp0726.fit": {
+    "source": "MISSION.FST > data/missions/mp0726.fit",
+    "sha256": "88a371bddfac406cc39f1a73c3e6477e5839339df86ad41f9f5c41a16343495a"
+  },
+  "data/missions/mp0727.fit": {
+    "source": "MISSION.FST > data/missions/mp0727.fit",
+    "sha256": "2fa813b435fd0de891217792a23cf99cbed1be49ddde19bc6ba7814710a38094"
+  },
+  "data/missions/mp0728.fit": {
+    "source": "MISSION.FST > data/missions/mp0728.fit",
+    "sha256": "88dba9830dd6db14298c9d5e219ab35aab2330677f95c534ca79df45f9c8f42e"
+  },
+  "data/missions/mp0729.fit": {
+    "source": "MISSION.FST > data/missions/mp0729.fit",
+    "sha256": "b74ae5e27e51c15a7bd4c3dc711eb6ad21aa5b9d7942b6e746901a46b09eee41"
+  },
+  "data/missions/mp0730.fit": {
+    "source": "MISSION.FST > data/missions/mp0730.fit",
+    "sha256": "c21d13c84eadc59ce3e2826aca763326db00d4843427fb7d162fef6264d951d8"
+  },
+  "data/missions/mp0731.fit": {
+    "source": "MISSION.FST > data/missions/mp0731.fit",
+    "sha256": "ecdaf8dbae1da461df85cf8435a50258176c82c841623d98535dc51cc41e85e9"
+  },
+  "data/missions/mxm0502.fit": {
+    "source": "MISSION.FST > data/missions/mxm0502.fit",
+    "sha256": "b4218b0b386c9840ac56d4720b9d8f15fe004706bb4bcd64e1d039b9b7274c85"
+  },
+  "data/missions/paredux.fit": {
+    "source": "MISSION.FST > data/missions/paredux.fit",
+    "sha256": "09fb99f9f83152d3128f53ba2adb419707d821b044fb0495973f2f09f24c71fa"
+  },
+  "data/missions/premiss.fit": {
+    "source": "Premiss.fst > data/missions/premiss.fit",
+    "sha256": "ce6e8d301d2b0dc0a617c16e10ec8a570a95b645e14a793d554442504e61b77b"
+  },
+  "data/missions/profiles/engine.fit": {
+    "source": "MISSION.FST > data/missions/profiles/engine.fit",
+    "sha256": "9c631fc7ff4267556c4612eef76ad76ed8444bc3ac866f903d7450a2aee9ed37"
+  },
+  "data/missions/profiles/pe000001.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pe000001.fit",
+    "sha256": "b767e5efa6651ce6b42c873a3179175a69d110fd4a008d268c6579338d73a42c"
+  },
+  "data/missions/profiles/pe000003.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pe000003.fit",
+    "sha256": "9275cd106ba80a1c0edfc1619162c3b99a810e09f3683d1d7f9dff367612b446"
+  },
+  "data/missions/profiles/pem00001.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pem00001.fit",
+    "sha256": "4741811275a4b9d86fbf6f4935af43109108c90f6c61d01a926b658db5d5a8d4"
+  },
+  "data/missions/profiles/pv21200.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv21200.fit",
+    "sha256": "a837d062b4a25c86160e185ee184e3c18590be4a5ffb2599eb35b2cf7901bdf6"
+  },
+  "data/missions/profiles/pv21500.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv21500.fit",
+    "sha256": "77626d4cd1443358b730d48f476d5d1feb6b6bca303dc82f3aaf987125955503"
+  },
+  "data/missions/profiles/pv21600.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv21600.fit",
+    "sha256": "9bc81a6427fc705ee4283091bbd8130cccd26223d1ccb48d08b9578f1f8d633d"
+  },
+  "data/missions/profiles/pv22200.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv22200.fit",
+    "sha256": "7a4994b9c2f5da6c803b0c79372d8bff9eb8d8fb3ae0210e9f4fb8a6a1bbe79f"
+  },
+  "data/missions/profiles/pv22400.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv22400.fit",
+    "sha256": "6208dcc7ba9655e052e037acf6a7026cdec06ce01eedbd6cda43266039a01ea3"
+  },
+  "data/missions/profiles/pv22701.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv22701.fit",
+    "sha256": "8fa2fdb1d188ec764c1fada0790c66e78e44a817a28388d621e25509c9ee1c92"
+  },
+  "data/missions/profiles/pv30400.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30400.fit",
+    "sha256": "5f3fc6b2a765cbcb722fc3cae027edda5597a6340aad7eccee41a0e3ebad7373"
+  },
+  "data/missions/profiles/pv30500.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30500.fit",
+    "sha256": "94aa1713119beba3b88bf3219992d636883a9c145f803bf33c00da7e74128924"
+  },
+  "data/missions/profiles/pv30501.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30501.fit",
+    "sha256": "e1a9d9ed7907f2957cb1fe7c23e20cee08ef986120a3887aeb965bd87afc2f74"
+  },
+  "data/missions/profiles/pv30600.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30600.fit",
+    "sha256": "e8101f340febdd2747b7ad84d9cb467cf2d943f423034f6384fe568ccb365ca0"
+  },
+  "data/missions/profiles/pv30601.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30601.fit",
+    "sha256": "e67881f878727b7edda2afbee4624bfc576ea3a4efd79b036d5a341382a33261"
+  },
+  "data/missions/profiles/pv30700.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30700.fit",
+    "sha256": "fb2388288965b50aa20c3aaca3c10853e8a8a91a0201593714429e8db595056d"
+  },
+  "data/missions/profiles/pv30800.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30800.fit",
+    "sha256": "8b916996e6c6aea692b6c78b692872471af5d322f39dace98bd617fbd144c193"
+  },
+  "data/missions/profiles/pv30900.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv30900.fit",
+    "sha256": "e39eff24d5510713d924ef147adbeee3ab6f4404ede619726641ea4bd9855eb2"
+  },
+  "data/missions/profiles/pv31000.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31000.fit",
+    "sha256": "121df3027cef3e6618d3b2919bb0cb71f5d61a5ac967f5db05ab5316ea6adff0"
+  },
+  "data/missions/profiles/pv31100.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31100.fit",
+    "sha256": "06466f0cd0cfd31a54f85c56ce45c7ed4accb4330cce9bfd27dbcbdb753ad7fe"
+  },
+  "data/missions/profiles/pv31200.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31200.fit",
+    "sha256": "164db5c0150bd3107d790fae803d430b321880e3b2afb05ab8873055111301d7"
+  },
+  "data/missions/profiles/pv31300.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31300.fit",
+    "sha256": "99c166b227fd69e268d9901ab96a78f331ffb4ca1e545275ca72529d07bf49be"
+  },
+  "data/missions/profiles/pv31400.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31400.fit",
+    "sha256": "3dcde8b4042848f7c01cb183c5bfc767bda22e3e635985b902cd92a4a53cc087"
+  },
+  "data/missions/profiles/pv31500.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31500.fit",
+    "sha256": "9273fdab60d6a2b3c8236602f879ca77edac0dea33ebe0df81847fffb26b19c3"
+  },
+  "data/missions/profiles/pv31600.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31600.fit",
+    "sha256": "cb08997aa0fecf369bd688ec78c01580fc89306c8a217badfac569bdb2af21d2"
+  },
+  "data/missions/profiles/pv31700.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31700.fit",
+    "sha256": "3f96527d2316f010443c887cf1497f3fb4ff9861a6f30271bb0b6d0c98679213"
+  },
+  "data/missions/profiles/pv31800.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv31800.fit",
+    "sha256": "be59ed33ceb124ff77008063b798741aaf91125e4e9a42d20e2b59b6b30c2b92"
+  },
+  "data/missions/profiles/pv32000.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv32000.fit",
+    "sha256": "7eae229a14f9285f598e6e3b6f7392aec344de66dbb8aa82da480c0be0a134b8"
+  },
+  "data/missions/profiles/pv32400.fit": {
+    "source": "MISSION.FST > data/missions/profiles/pv32400.fit",
+    "sha256": "4b091a2f626e338b2e9f1ff04c4a35fb004f7db4b6349ebb294cc13595d233f7"
+  },
+  "data/missions/profiles/trainfiv.fit": {
+    "source": "MISSION.FST > data/missions/profiles/trainfiv.fit",
+    "sha256": "ef3501d97dfd32fe5cddbfb6875c83bb78619e731519a94497f37ec89d7f3425"
+  },
+  "data/missions/profiles/trainfor.fit": {
+    "source": "MISSION.FST > data/missions/profiles/trainfor.fit",
+    "sha256": "6db2425091a36014145d8d03eff3fd51bc942c1ece020aa92e437180c8cff7f6"
+  },
+  "data/missions/profiles/trainone.fit": {
+    "source": "MISSION.FST > data/missions/profiles/trainone.fit",
+    "sha256": "8f4ee5f53f5b0bab5bf9657365372fe5214a8cff199d784c0348df845a2ad391"
+  },
+  "data/missions/profiles/trainsix.fit": {
+    "source": "MISSION.FST > data/missions/profiles/trainsix.fit",
+    "sha256": "5bd837b3c5ffea3d211ef3c4f68546e9e85885d70747401f3666bd704a55703c"
+  },
+  "data/missions/profiles/trainthr.fit": {
+    "source": "MISSION.FST > data/missions/profiles/trainthr.fit",
+    "sha256": "f795d3c1fc30821c7613b196bc9071fbfcd29485ec6506a721cf055596d5b828"
+  },
+  "data/missions/profiles/traintwo.fit": {
+    "source": "MISSION.FST > data/missions/profiles/traintwo.fit",
+    "sha256": "759af60fd6e4718a51f28f0bc8f156758d05d2bf58642526e6061740aa247427"
+  },
+  "data/missions/rizz0100.fit": {
+    "source": "RizZ0100.FST > data/missions/rizz0100.fit",
+    "sha256": "a92eff535d1e4e1a63053f66e4cc85154141ed7bcd86cb747abe1370a1ee4132"
+  },
+  "data/missions/rizz0102.fit": {
+    "source": "RizZ0102.fst > data/missions/rizz0102.fit",
+    "sha256": "ad7a48e4919fbbc3ad40f826d9fa9ba7fd047a930d599f9aaa71dae27f11801a"
+  },
+  "data/missions/rizz0103.fit": {
+    "source": "RizZ0103.FST > data/missions/rizz0103.fit",
+    "sha256": "236a67cbd564ec3115ace23b83073c3b0c57e388a66ec1e90d80606dd183b04d"
+  },
+  "data/missions/rizz0104.fit": {
+    "source": "RizZ0104.fst > data/missions/rizz0104.fit",
+    "sha256": "e31fa6f2341b2006f3963576f87fea5187237de37d4b42e86820e3746a38c679"
+  },
+  "data/missions/rizz0105.fit": {
+    "source": "RizZ0105.fst > data/missions/rizz0105.fit",
+    "sha256": "2d34e941e6e221fb93d6c43427094ca07bf1aacc3e9af2f3dbc50a786abee11a"
+  },
+  "data/missions/rizz0106.fit": {
+    "source": "RizZ0106.fst > data/missions/rizz0106.fit",
+    "sha256": "ee0e03fe7276b71bbe7f2c630802b30c130eec0cfe03bd95ef5f4c42cd6c7d4e"
+  },
+  "data/missions/rizz0201.fit": {
+    "source": "RizZ0201.FST > data/missions/rizz0201.fit",
+    "sha256": "8946770491f9ec7ff85c02f79f8d3bbbf7592d59ce52bda3f2f51be0f03e769d"
+  },
+  "data/missions/rizz0202.fit": {
+    "source": "RizZ0202.FST > data/missions/rizz0202.fit",
+    "sha256": "5a0aeb9b94b778df9d55c13b905a6eeeb8d8f0ed3ab00bdd8b9f8bd05d691b39"
+  },
+  "data/missions/rizz0203.fit": {
+    "source": "RizZ0203.FST > data/missions/rizz0203.fit",
+    "sha256": "2ea5820e162f8df19949662e9c32f2871b71a4c0614edba5982529a90e81791a"
+  },
+  "data/missions/rizz0204.fit": {
+    "source": "RizZ0204.FST > data/missions/rizz0204.fit",
+    "sha256": "028835614e041a606e2c36f47bb3ec5ac1524099bd21f067aa52c3f9f2d304ef"
+  },
+  "data/missions/rizz0205.fit": {
+    "source": "RizZ0205.FST > data/missions/rizz0205.fit",
+    "sha256": "943e803e6b9ca9d822780d2876e7aac7a8f0da23b45582923739196caabeb6bf"
+  },
+  "data/missions/rizz0206.fit": {
+    "source": "RizZ0206.FST > data/missions/rizz0206.fit",
+    "sha256": "2763c10af11974cb84bfd63aaac2383876d5f5b0860acba00c1aa4f8f0693dd7"
+  },
+  "data/missions/rizz0301.fit": {
+    "source": "RizZ0301.FST > data/missions/rizz0301.fit",
+    "sha256": "c51548ef56d35e0033b02857a56788ca29a537bff4c0325ada81618eb6aab583"
+  },
+  "data/missions/rizz0302.fit": {
+    "source": "RizZ0302.FST > data/missions/rizz0302.fit",
+    "sha256": "7ab5b81ac6b513d2075489feb6f689afc101a690b83889d962746856588db804"
+  },
+  "data/missions/rizz0303.fit": {
+    "source": "RizZ0303.FST > data/missions/rizz0303.fit",
+    "sha256": "c37e5967ba6ce2ac2393737c90c6ed4ada40d1dd154c8de54f5d2dc2e9cea2f3"
+  },
+  "data/missions/rizz0304.fit": {
+    "source": "RizZ0304.FST > data/missions/rizz0304.fit",
+    "sha256": "f6951a7ec2d03bb8a480f3af29d2dcbd159d8ad75b4e9e15055db2d62268aeee"
+  },
+  "data/missions/rizz0305.fit": {
+    "source": "RizZ0305.FST > data/missions/rizz0305.fit",
+    "sha256": "2b6d2b0c4533e8091ac0c90f62cf762f2c56774d055555fe30469620507e448f"
+  },
+  "data/missions/rizz0306.fit": {
+    "source": "RizZ0306.FST > data/missions/rizz0306.fit",
+    "sha256": "ed04a27413b786242e5ffe0c61ae6181f730ac87066731ed2467dd2dc595283f"
+  },
+  "data/missions/rizz0401.fit": {
+    "source": "RizZ0401.FST > data/missions/rizz0401.fit",
+    "sha256": "2641daa54db1947a4a56366cf7c761a7fa05f95a8dcab16f1b4a5529f1da191d"
+  },
+  "data/missions/rizz0402.fit": {
+    "source": "RizZ0402.FST > data/missions/rizz0402.fit",
+    "sha256": "79f2aab83aa26064494b208dcebe1bbfaf521cd68c3a31bb1cab7d86af332fe5"
+  },
+  "data/missions/rizz0403.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403.fit",
+    "sha256": "fdd254470966c6da28348d9f09b75568672c5b356204ab5afc76a77152b9cb31"
+  },
+  "data/missions/rizz0403c.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c.fit",
+    "sha256": "c440b61ae505c06acacde35ab9183a21fe51eb7800d077e19ef41c9171e0b1cb"
+  },
+  "data/missions/rizz0403c1_3p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c1_3p.fit",
+    "sha256": "85b2d80f3c1f4b22ca370f8ccda58548b03787ad0240c0b91539263f711f2fe1"
+  },
+  "data/missions/rizz0403c1_5p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c1_5p.fit",
+    "sha256": "3f17a10c416d3c1f9cc87f99d892cbeb8583fb641b30acb27f7d92b62ff3edba"
+  },
+  "data/missions/rizz0403c2_3p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c2_3p.fit",
+    "sha256": "a82f2336f4c5efbc27de782a8195bdc5f0c8ad0194bcb6e748f3c18b3abc7426"
+  },
+  "data/missions/rizz0403c2_5p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c2_5p.fit",
+    "sha256": "b0b9cce07fd99262224b9544f738eb92f808f48c2c249226dd3391113ffeda1f"
+  },
+  "data/missions/rizz0403c3_5p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c3_5p.fit",
+    "sha256": "8f4f6778a76e99ca549a956efc6af00d6456c7f48db42aba8da87a4a6ab70532"
+  },
+  "data/missions/rizz0403c4_5p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c4_5p.fit",
+    "sha256": "d5bd02b6ea9536fb349b611bd5fa61fae6f5891be03254938f1a85e498fb1049"
+  },
+  "data/missions/rizz0403c_2p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403c_2p.fit",
+    "sha256": "5ff3651e82bf00d3f511b6c859168de3c7c5e1e3b7139dd4377a1e3d43d4ee51"
+  },
+  "data/missions/rizz0403mp.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403mp.fit",
+    "sha256": "deb3cc03cbbd4a603b42572a3783bd3ae4d2a7766d7a042d63d8aa7382c5de6f"
+  },
+  "data/missions/rizz0403s.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403s.fit",
+    "sha256": "419ec88036761332aa4fc979289be1ac558c3fced34ec524089a305de5744cea"
+  },
+  "data/missions/rizz0403s_2p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403s_2p.fit",
+    "sha256": "6b476080a63d755b4f766ae1d4704be6552f173102387cc83ad69a38b9a9caa8"
+  },
+  "data/missions/rizz0403s_3p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403s_3p.fit",
+    "sha256": "0a4b8c0747c4cfbb4e3c8db8a6bf05dc908e909e23c3d17ae2b5a35e7a72ff7a"
+  },
+  "data/missions/rizz0403s_5p.fit": {
+    "source": "RizZ0403.FST > data/missions/rizz0403s_5p.fit",
+    "sha256": "ce7f6cec0cfab80bd01288e13a899deaba867e71487aab3dc910920e7710d2c8"
+  },
+  "data/missions/rizz0404.fit": {
+    "source": "RizZ0404.FST > data/missions/rizz0404.fit",
+    "sha256": "954e3a5e73962e3d49349a95aecd63e753390ba699a3ea369413db86d8ff8284"
+  },
+  "data/missions/rizz0405.fit": {
+    "source": "RizZ0405.FST > data/missions/rizz0405.fit",
+    "sha256": "fdcc62733d1afb5c56329a60623025ef4daf98e0f1f11f858ce60d8ed456fcd7"
+  },
+  "data/missions/rizz0406.fit": {
+    "source": "RizZ0406.FST > data/missions/rizz0406.fit",
+    "sha256": "f9a10a716895582ca0a9dd62db3d454213eb730e5cbbbc436e688bf54c657ade"
+  },
+  "data/missions/rizz0501.fit": {
+    "source": "RizZ0501.FST > data/missions/rizz0501.fit",
+    "sha256": "4766c1b295337acf3f49b66f920450e62e2dca16a306b7f0e9dce2d43d5a94a5"
+  },
+  "data/missions/rizz0502.fit": {
+    "source": "RizZ0502.FST > data/missions/rizz0502.fit",
+    "sha256": "1850f0eb33b5ae6d58437bb803a2ebac89c3ef78640f22a6853695b72c9b977f"
+  },
+  "data/missions/rizz0503.fit": {
+    "source": "RizZ0503.FST > data/missions/rizz0503.fit",
+    "sha256": "ed5defcfafbf3796eeceb4a69d66f86ac32aa6113cff6bf68d3bf74257a3ae38"
+  },
+  "data/missions/rizz0504.fit": {
+    "source": "RizZ0504.FST > data/missions/rizz0504.fit",
+    "sha256": "86888db44898dc474d59f293d8be751079e76f0476c9896b06e29cf2bdca4687"
+  },
+  "data/missions/rizz0505.fit": {
+    "source": "RizZ0505.FST > data/missions/rizz0505.fit",
+    "sha256": "077dd9dc6d99fd964b5fce097c2b4d8a53b5c3a01d748c9ef33f3d4015e3a28f"
+  },
+  "data/missions/rizz0506.fit": {
+    "source": "RizZ0506.FST > data/missions/rizz0506.fit",
+    "sha256": "1ca5d1b1421f3d8890c64c4a93ad2e5490e0108bcf91be623ca629b63033f4e0"
+  },
+  "data/missions/testmis1.fit": {
+    "source": "MISSION.FST > data/missions/testmis1.fit",
+    "sha256": "11d04e7f5aa2c8dea16d0e7fbc334cf4faa178a3bed77ef7e2e74830ad573378"
+  },
+  "data/missions/theguns.fit": {
+    "source": "MISSION.FST > data/missions/theguns.fit",
+    "sha256": "504bc93f713a1340ee461c77686d9d48258c0f5515b2e4f919a42882df00f177"
+  },
+  "data/missions/urbana.fit": {
+    "source": "MISSION.FST > data/missions/urbana.fit",
+    "sha256": "81afea3500464749b3cf028f78c3cfa1a9148afc6bddd0490c945e59d591be85"
+  },
+  "data/missions/warriors/pcrewa.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pcrewa.fit",
+    "sha256": "a5999b3a0f14f1ef3d00c999ce33fb98c29d306f089e766471af2a0aa67f8911"
+  },
+  "data/missions/warriors/pcrewb.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pcrewb.fit",
+    "sha256": "f3127634c24b14ded610bbceb1b0dc61c379e94a310af974ba8827658bee7b48"
+  },
+  "data/missions/warriors/pcrewc.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pcrewc.fit",
+    "sha256": "a58422906cdce43f559f075cd5e655d64e95e03456252f5e8275fa6b0e010bd7"
+  },
+  "data/missions/warriors/pcrewd.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pcrewd.fit",
+    "sha256": "fd62ad573248c07e2a97b34859050f9a25630a097757630b8e185c20bca1786c"
+  },
+  "data/missions/warriors/pcrewe.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pcrewe.fit",
+    "sha256": "c5bb100541cf7533d3c9041b53c5b5339fd9ea548f89cac39b2b01136837dd3b"
+  },
+  "data/missions/warriors/pmw00001.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00001.fit",
+    "sha256": "8dd29528e8c206cdeccd64b0b6b9c345f6ae82c5d3124bd6067fc0778c0f7a09"
+  },
+  "data/missions/warriors/pmw00002.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00002.fit",
+    "sha256": "2aede006ce5844e0e5fc8d63ac6c558bb6707b105f291355fde04b080dd1cf1e"
+  },
+  "data/missions/warriors/pmw00003.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00003.fit",
+    "sha256": "c1304f18a2f8b8aed68da9c3dd6adc764b2d8477de0649241ab960d8ca8cfb16"
+  },
+  "data/missions/warriors/pmw00004.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00004.fit",
+    "sha256": "4ec821dc7bfb5a3d3d85ac3858c095b5759d4f29d49206dc209da8d429e6b96c"
+  },
+  "data/missions/warriors/pmw00006.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00006.fit",
+    "sha256": "d1d904cde71db56d6d5484515a2cfa15bfe7bca33cae8b4fb3afae178d365fb2"
+  },
+  "data/missions/warriors/pmw00008.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00008.fit",
+    "sha256": "7b8cc6aa8d5e51b3f2e47fd24e6e8a2600e3c5eec533fb9f51beee9064717dcf"
+  },
+  "data/missions/warriors/pmw00009.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00009.fit",
+    "sha256": "dd8979761d5ee4dabc20255f13320b6ed2b2128222c9e7f8dae00f59e83742a9"
+  },
+  "data/missions/warriors/pmw00010.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00010.fit",
+    "sha256": "7d6e651eb60f49e4e1970f6310cc148863f26b6ab67638d811b953b3e01c6667"
+  },
+  "data/missions/warriors/pmw00011.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00011.fit",
+    "sha256": "e9b3a9737bde1b1952d0b08695000b9d08677e1ec08dfb42c67eed886eedddfe"
+  },
+  "data/missions/warriors/pmw00012.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00012.fit",
+    "sha256": "e09df6c78616b75a301622a05309373492e9325965e86808b73893529b5efac1"
+  },
+  "data/missions/warriors/pmw00013.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00013.fit",
+    "sha256": "e7ae163846740159e1bb1a6b77de51a27774ce472be6c40b23da327f0aad6408"
+  },
+  "data/missions/warriors/pmw00030.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00030.fit",
+    "sha256": "5b77f16b779ce91100a6bebdfae488772825bed03fd2ab414411d6adb397ae5c"
+  },
+  "data/missions/warriors/pmw00035.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00035.fit",
+    "sha256": "af3ed51dc90e2b450c5e1bd8cf87d980bca67cb4198c6fd4190e74dcf4217adc"
+  },
+  "data/missions/warriors/pmw00081.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00081.fit",
+    "sha256": "34423001652d1940dcd4630e7e23b058df6f5f84b4dbfeb3d3fd63be461f478d"
+  },
+  "data/missions/warriors/pmw00082.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00082.fit",
+    "sha256": "b54f2b4f70d8a30c13bf133bf2893d3827c9a155bfd902052b963316a272e6b1"
+  },
+  "data/missions/warriors/pmw00083.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00083.fit",
+    "sha256": "3ce490893508d6ca75d9b1c741b07089db2b40a7bf903d93c25c0e960b2b5133"
+  },
+  "data/missions/warriors/pmw00084.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00084.fit",
+    "sha256": "e36fc5871aa90be83f4a8f2be4fc1d42e52dd481a45f457915d4853e60c991c3"
+  },
+  "data/missions/warriors/pmw00085.fit": {
+    "source": "MISSION.FST > data/missions/warriors/pmw00085.fit",
+    "sha256": "31e4fb203cbdbfa26670a0c7a88d6808b2faf69394d256aa6e82c70d03bd6d56"
+  },
+  "data/missions/warriors/war001.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war001.fit",
+    "sha256": "76a0a9cb70c8398e776b07eb99092554352309f5901a9def9a62676de6620cb1"
+  },
+  "data/missions/warriors/war002.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war002.fit",
+    "sha256": "86e0807e30ab091bac56aaa5718d6fe511864f0f430df0a685c18ec0c05f56ee"
+  },
+  "data/missions/warriors/war003.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war003.fit",
+    "sha256": "50fe4e878bb8672b43fde7667da16ba493f5ea04c3180d545f6e8e1d1bb45bb0"
+  },
+  "data/missions/warriors/war003a.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war003a.fit",
+    "sha256": "7938e11164178e9b260f0683813ebb70162b795a349e7d2e748b3a352a8655eb"
+  },
+  "data/missions/warriors/war004.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war004.fit",
+    "sha256": "a52cece46d9f4f9dfcdab6cf205d2f14f1557bb8da012c38e8af992487bbe81c"
+  },
+  "data/missions/warriors/war005.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war005.fit",
+    "sha256": "c17ba869cc4b90d5707c34f68c06238b9b8eef30af7361991243c341d3eddf2a"
+  },
+  "data/missions/warriors/war006.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war006.fit",
+    "sha256": "c66e14d022da7011e2b20da114f5c75d615e6377b9cf8edfcba4ed235e3d099a"
+  },
+  "data/missions/warriors/war007.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war007.fit",
+    "sha256": "1d29f0d68e10b1fa6a365a13944ffefafda8c35f84500fc1ecfd9849b52744a4"
+  },
+  "data/missions/warriors/war008.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war008.fit",
+    "sha256": "dd28c09e3c831b8ca2dfb86edbe25860227acb475334e36e56292784a9e57d29"
+  },
+  "data/missions/warriors/war009.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war009.fit",
+    "sha256": "82e0fc0dc34af9b75586c5970470d8daef8188f6a38d692394cf4ee1af8d6c82"
+  },
+  "data/missions/warriors/war010.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war010.fit",
+    "sha256": "5fd835a0322127f7e9c239b45a0a90fc1e4193628413b7ec5e9d15d36f4f70a2"
+  },
+  "data/missions/warriors/war011.fit": {
+    "source": "MISSION.FST > data/missions/warriors/war011.fit",
+    "sha256": "f3cc8b4c8f6f9c44332a63b5327fe4120c6fd0e44c43f8da14354fb21cbe6e7c"
+  },
+  "data/missions/wetnwild.fit": {
+    "source": "MISSION.FST > data/missions/wetnwild.fit",
+    "sha256": "1b967701d6faadfc95c562b7a8f0f12cedad131402f300f57479efa7d76f25b2"
+  },
+  "data/missions/xriz0101.fit": {
+    "source": "XRiz0101.FST > data/missions/xriz0101.fit",
+    "sha256": "e705b56e6653c7e12275f4c8671ae8ac2e3507fc51d4b103da3b9c70af28f788"
+  },
+  "data/missions/xriz0102.fit": {
+    "source": "XRiz0102.FST > data/missions/xriz0102.fit",
+    "sha256": "edcd5a0649b01a8c593e91be6f6484cbd241575238fe9cd3b253ce38c396a798"
+  },
+  "data/missions/xriz0103.fit": {
+    "source": "XRiz0103.FST > data/missions/xriz0103.fit",
+    "sha256": "cab9a9997a0431725acf1222e8c3fa0514ca1beb141810fc0aaa901a0922eea8"
+  },
+  "data/missions/xriz0104.fit": {
+    "source": "XRiz0104.FST > data/missions/xriz0104.fit",
+    "sha256": "7d13f47331fa5475ea8294fe27bf178f1bcf2cdacbb4dd5a7143170f02555444"
+  },
+  "data/missions/xriz0201.fit": {
+    "source": "XRiz0201.FST > data/missions/xriz0201.fit",
+    "sha256": "1908121fbc1b4011951fb8fc351e7de433c3147163c3fdb2701b3369bdf3f7fb"
+  },
+  "data/missions/xriz0202.fit": {
+    "source": "XRiz0202.FST > data/missions/xriz0202.fit",
+    "sha256": "e9d9719221245de577e3e6cabb5ca548661507182036ca86b4a4d505a439454b"
+  },
+  "data/missions/xriz0203.fit": {
+    "source": "XRiz0203.FST > data/missions/xriz0203.fit",
+    "sha256": "fc59b2080e240cd174ac8a44d0550d16c65916b9305a21cd1783399c1653431b"
+  },
+  "data/missions/xriz0204.fit": {
+    "source": "XRiz0204.FST > data/missions/xriz0204.fit",
+    "sha256": "97fbce724f5d3cfb1d17885c3d84acfe9e3177a3fbc7c20f3dec2d73aa4df22c"
+  },
+  "data/missions/xriz0301.fit": {
+    "source": "XRiz0301.FST > data/missions/xriz0301.fit",
+    "sha256": "3e95b585aa485703a8c4d5065a130f924266487870fb795d70be8b419f8bce8d"
+  },
+  "data/missions/xriz0302.fit": {
+    "source": "XRiz0302.FST > data/missions/xriz0302.fit",
+    "sha256": "feadd3bb4003ab63edcfa1e293fb4a9597d6786f42689adf03c58f1a12b1ae99"
+  },
+  "data/missions/xriz0303.fit": {
+    "source": "XRiz0303.FST > data/missions/xriz0303.fit",
+    "sha256": "f232e02e06dc62dc3aca444a174c424dc4c19699933133df4441874cad593865"
+  },
+  "data/missions/xriz0304.fit": {
+    "source": "XRiz0304.FST > data/missions/xriz0304.fit",
+    "sha256": "18653249a1fb45b001004dc4d4dc9bef6ea9d211594b7a6ed160642b63378f7b"
+  },
+  "data/savegame/arena.mpk": {
+    "source": "data/SAVEGAME/ARENA.MPK",
+    "sha256": "8a9a5d8d1c9b309c6a4942d9e62808eb12504e46791e551db7cf613ac020608d"
+  },
+  "data/savegame/arena2.mpk": {
+    "source": "data/SAVEGAME/Arena2.MPK",
+    "sha256": "21be10242f2864f265e01ff72b7f1b23b85394b04a2ae4e5c10b6f157b7e8cf4"
+  },
+  "data/savegame/artyland.mpk": {
+    "source": "data/SAVEGAME/Artyland.mpk",
+    "sha256": "623e975efa62c7a6ccf5ff46abd06ae3f6494735935a23e2d5e0667e52028abd"
+  },
+  "data/savegame/bakwoods.mpk": {
+    "source": "data/SAVEGAME/BAKWOODS.MPK",
+    "sha256": "cd66671dbabf28bb96b46cd763082c00e5ea7049523ed1dd335b964775ad37d5"
+  },
+  "data/savegame/bandits.mpk": {
+    "source": "data/SAVEGAME/bandits.MPK",
+    "sha256": "3968bd8f89fee620a5695d4be65c296e08071a52b8b1a35f0e9a0600fcefc9cc"
+  },
+  "data/savegame/bloodgrw.mpk": {
+    "source": "data/SAVEGAME/BLOODGRW.MPK",
+    "sha256": "9f7672ffb406776390f88d5ad6e1d7ad6db354ebe63e72947302e8e45d0174a3"
+  },
+  "data/savegame/brchline.mpk": {
+    "source": "data/SAVEGAME/BRCHLINE.MPK",
+    "sha256": "3ad9cf384aade846f0263a4ebbc0cf30067f440b79e19dc402d4983efcf9db97"
+  },
+  "data/savegame/brclinna.mpk": {
+    "source": "data/SAVEGAME/BRCLINNA.MPK",
+    "sha256": "12c6551acb431b8765a4c28b5e002673271d61f261db6ed4b0b093933b6180a8"
+  },
+  "data/savegame/breechvalleytl.mpk": {
+    "source": "data/SAVEGAME/BreechValleyTL.MPK",
+    "sha256": "effc672d6a4930f00558fd8dabf04595050ded7d433102c50cfef4d9c245bd6d"
+  },
+  "data/savegame/cachkill.mpk": {
+    "source": "data/SAVEGAME/CACHKILL.MPK",
+    "sha256": "c752406c91bfc18755c373c8dab3e014cc09461888f60de14851e02fe226c559"
+  },
+  "data/savegame/caldera.mpk": {
+    "source": "data/SAVEGAME/CALDERA.MPK",
+    "sha256": "d5b9ab65198aafeffbe0690c9d25f37ef4c8e340a73559674f722bcff25f9507"
+  },
+  "data/savegame/capisld2.mpk": {
+    "source": "data/SAVEGAME/CapIsld2.mpk",
+    "sha256": "fdcf0ce0c02cb4a4cf040808f36563b59ad55e2eff08aa3f03bcd7439a2993f9"
+  },
+  "data/savegame/captisld.mpk": {
+    "source": "data/SAVEGAME/CAPTISLD.MPK",
+    "sha256": "4b3107c86485982d0dcad7b147b86c3acae44c49d82e462c9703f4a5c431571c"
+  },
+  "data/savegame/cheesedm.mpk": {
+    "source": "data/SAVEGAME/CheeseDM.MPK",
+    "sha256": "e89a6bea7a7f9dd68523e19dc55e12cf18102be1282fc058c80973e06f0a505c"
+  },
+  "data/savegame/cheesedv.mpk": {
+    "source": "data/SAVEGAME/CheeseDV.MPK",
+    "sha256": "902fc5dc5e0b3255e96ad2478d80838b5d8837fac029228148877a88a7c75146"
+  },
+  "data/savegame/chezemap.mpk": {
+    "source": "data/SAVEGAME/CheZemap.MPK",
+    "sha256": "850a9f4a620c3a09c62e37dc0f9a8a8e5648c6c386a0d3d8f007af419b6ebadc"
+  },
+  "data/savegame/cptbasna.mpk": {
+    "source": "data/SAVEGAME/CPTBASNA.MPK",
+    "sha256": "b86e3ea5d234ccb1d1a5af04c9be084f4538e6229086ae09a625adebca9c1f95"
+  },
+  "data/savegame/cptbsdea.mpk": {
+    "source": "data/SAVEGAME/CPTBSDEA.MPK",
+    "sha256": "8eff8f831fa26e962f7fdfd9dee9399025463b2264419699fb236d0fda1d2b16"
+  },
+  "data/savegame/cptrbase.mpk": {
+    "source": "data/SAVEGAME/CPTRBASE.MPK",
+    "sha256": "be8124866bbabefcce9f0d7078fea95e0b7bcbc35f2712271bd61cee2dcf1c9b"
+  },
+  "data/savegame/cptrlock.mpk": {
+    "source": "data/SAVEGAME/CPTRLOCK.MPK",
+    "sha256": "87c04d38d0e55402071853931d6ab434a57d2db6feb6fd58a61bd527ee725171"
+  },
+  "data/savegame/darkcity.mpk": {
+    "source": "data/SAVEGAME/DarkCity.MPK",
+    "sha256": "fcca4408e164631a7ec94a9510f0bc85dbfdc1fe7d45330e249170b36bccfef3"
+  },
+  "data/savegame/doomisle.mpk": {
+    "source": "data/SAVEGAME/DoomIsle.MPK",
+    "sha256": "54b77477bbc8197408299ac1ca8189a46a89bba7f74bb72db958e6453b31f283"
+  },
+  "data/savegame/dvalley.mpk": {
+    "source": "data/SAVEGAME/DVALLEY.MPK",
+    "sha256": "516a3e910c2bd12b4a05719f2aa64a0206d6f76eac4a20a733180d601f36d397"
+  },
+  "data/savegame/fort.mpk": {
+    "source": "data/SAVEGAME/FORT.MPK",
+    "sha256": "a202e4af3f5a1813c8c94bea6c090cda7aa051bd82f157ae5ee3a0adaddbebe1"
+  },
+  "data/savegame/fortna.mpk": {
+    "source": "data/SAVEGAME/FORTNA.MPK",
+    "sha256": "377846c42125596693b3fa29fa4a5136cd912c53e4df132e125f92f446682b82"
+  },
+  "data/savegame/gadaffii.mpk": {
+    "source": "data/SAVEGAME/Gadaffii.MPK",
+    "sha256": "6b3f6e3bb1e8d6adef36b803e01cd8733ecc4b37d9d7e17cae5780f415652e02"
+  },
+  "data/savegame/grandcanyonbrawl.mpk": {
+    "source": "data/SAVEGAME/GrandCanyonBrawl.MPK",
+    "sha256": "321ec32631a061dcc9557878a5743689e30647221cf57388d31603b1f4c7d7a2"
+  },
+  "data/savegame/gunbunk.mpk": {
+    "source": "data/SAVEGAME/GUNBUNK.MPK",
+    "sha256": "ea58b9842925bf1767985c3ffe80d064c1745e430ee0a823d70ca3f01c484d2f"
+  },
+  "data/savegame/hvrdmmt.mpk": {
+    "source": "data/SAVEGAME/HVRDMMT.MPK",
+    "sha256": "f8c42903efe923655277b0b9b50567b09b1b0489c322f92feb5836e3d11f8787"
+  },
+  "data/savegame/indstkna.mpk": {
+    "source": "data/SAVEGAME/INDSTKNA.MPK",
+    "sha256": "6d78b16dc780eaf47d9699d7b4b9b71c9fac920e93399b3cbbf172a172976b8c"
+  },
+  "data/savegame/indystrk.mpk": {
+    "source": "data/SAVEGAME/INDYSTRK.MPK",
+    "sha256": "394af47c9e036ccab2d60eb75f522b65beb8bff7cec18d306d38cd140aef6f1e"
+  },
+  "data/savegame/kinghill.mpk": {
+    "source": "data/SAVEGAME/KINGHILL.MPK",
+    "sha256": "fe9282b255492417fae53a110695bde000face164692f03b6765cac9f5ed7b57"
+  },
+  "data/savegame/kingisle.mpk": {
+    "source": "data/SAVEGAME/KINGISLE.MPK",
+    "sha256": "dbede1decbbfba4125911142572230bb9422a85e9306e984390d036f9690a30f"
+  },
+  "data/savegame/kinglock.mpk": {
+    "source": "data/SAVEGAME/KINGLOCK.MPK",
+    "sha256": "a45dfdd405d94a002b3171e5fc5a3127dfd45a58d9caed68f239b8d46b746fbb"
+  },
+  "data/savegame/lakeofazura.mpk": {
+    "source": "data/SAVEGAME/LakeOfAzura.MPK",
+    "sha256": "a9bb51158919d9f56f68ac8a8017f276c6bd94b60cae6c03441e8065ff2ba90d"
+  },
+  "data/savegame/lebowski.mpk": {
+    "source": "data/SAVEGAME/LEBOWSKI.MPK",
+    "sha256": "c65f1cd9d9519b48e469d7bfc2c6ea8c4f8011db273cd392e0c1f8b718b910dd"
+  },
+  "data/savegame/manybase.mpk": {
+    "source": "data/SAVEGAME/MANYBASE.MPK",
+    "sha256": "79355c55de11f4e49b514c4f28ecf77e4ecbeec42741affcc3a5f0b1a4793f94"
+  },
+  "data/savegame/manylock.mpk": {
+    "source": "data/SAVEGAME/MANYLOCK.MPK",
+    "sha256": "e141c85c3dbe096e741bcc6294a5187140585259d9f5d742f1dde9c0beb88777"
+  },
+  "data/savegame/mnybsena.mpk": {
+    "source": "data/SAVEGAME/MNYBSENA.MPK",
+    "sha256": "5d1c004a0a16382e89d0134bc1c98283a7a5b7660863be76aa45d66c1ac11ee9"
+  },
+  "data/savegame/momboislandbrawl.mpk": {
+    "source": "data/SAVEGAME/MomboIslandBrawl.MPK",
+    "sha256": "82b9615b38f8f31b382ba127d4bd838590ee088d500e16b957893c4756f67545"
+  },
+  "data/savegame/mousetrp.mpk": {
+    "source": "data/SAVEGAME/MOUSETRP.MPK",
+    "sha256": "7fa3bc41d7296b926caf752f86cbe285de9e00e6846d5afc382e98a3b11cc818"
+  },
+  "data/savegame/ntbreach.mpk": {
+    "source": "data/SAVEGAME/NTBreach.mpk",
+    "sha256": "0b2636544f5cff952476f85ec181a167db787843a6e6980936de9fb73c35ad14"
+  },
+  "data/savegame/oniondv.mpk": {
+    "source": "data/SAVEGAME/OnionDV.mpk",
+    "sha256": "64698c52eebf88424427ffba22d72e3bbda009a6dd30dda7857511459cb9325e"
+  },
+  "data/savegame/powrlock.mpk": {
+    "source": "data/SAVEGAME/POWRLOCK.MPK",
+    "sha256": "f179abb807843455a1e1b75fec55027ecc0fb8a2ea4c39a9340df8b06101b1c3"
+  },
+  "data/savegame/powrsrg2.mpk": {
+    "source": "data/SAVEGAME/POWRSRG2.MPK",
+    "sha256": "0144dda817bf92916cbf30cfa3eef5dbee9fce2a712e9b367ad26bca0e3b60e6"
+  },
+  "data/savegame/powrsurg.mpk": {
+    "source": "data/SAVEGAME/POWRSURG.MPK",
+    "sha256": "55c9daf4625de0be338e254947a1e192b185610fbf361ee1655d9e5104727f6a"
+  },
+  "data/savegame/puncture.mpk": {
+    "source": "data/SAVEGAME/PUNCTURE.MPK",
+    "sha256": "b34184027ff977ce6b60da4f739c27f323ddf871702c52a4b765a17bac3ff2a2"
+  },
+  "data/savegame/pwrsrgna.mpk": {
+    "source": "data/SAVEGAME/PWRSRGNA.MPK",
+    "sha256": "48332625534ae304e42d9c8db8d9b49e61df2f1671b17f5910880f0407565c44"
+  },
+  "data/savegame/random.mpk": {
+    "source": "data/SAVEGAME/RANDOM.MPK",
+    "sha256": "685ca44a0f0fecb5c74b27d66bdb78f8bd231f0ff1c0372cd0740a7187137c6e"
+  },
+  "data/savegame/rdvalley.mpk": {
+    "source": "data/SAVEGAME/RDvalley.MPK",
+    "sha256": "4163b85e52f01fb05745cf7ff19a70931974b103c04d327584e403a227169bc1"
+  },
+  "data/savegame/shangs.mpk": {
+    "source": "data/SAVEGAME/Shangs.MPK",
+    "sha256": "9f5a5e3ba4c34464fc937cca11f3101469d5f74f89d22c005e6133021e418b6d"
+  },
+  "data/savegame/shoogun1.mpk": {
+    "source": "data/SAVEGAME/shoogun1.MPK",
+    "sha256": "bc71cee03f6ebf3b71665b38070cd2afb4178ad20d056e1670a0d01504fbfeb8"
+  },
+  "data/savegame/shoogun2.mpk": {
+    "source": "data/SAVEGAME/shoogun2.MPK",
+    "sha256": "f4cce061bf2963924e6a0b3e6f2d8f46235a8d398f5972f7394e3837739b0c73"
+  },
+  "data/savegame/shoogun3.mpk": {
+    "source": "data/SAVEGAME/shoogun3.MPK",
+    "sha256": "133933c7e33ff3553cb6562cb2f85ac5c9206d853c41e270aca5e63430daeb56"
+  },
+  "data/savegame/strhold2.mpk": {
+    "source": "data/SAVEGAME/StrHold2.mpk",
+    "sha256": "29bf384bb48d5bd48b5654580ce745ff2b05743a334fa0e52daf2d2327a1fd53"
+  },
+  "data/savegame/swampna.mpk": {
+    "source": "data/SAVEGAME/SWAMPNA.MPK",
+    "sha256": "adca0803bb235df90b19bac64a25e33cd3642ad2711976240531b7b15b02a8c1"
+  },
+  "data/savegame/swamprat.mpk": {
+    "source": "data/SAVEGAME/SWAMPRAT.MPK",
+    "sha256": "d2405a77072ccdcce295a133716564e886fc83f53a9eaffeac2db6502a43a578"
+  },
+  "data/savegame/three.mpk": {
+    "source": "data/SAVEGAME/THREE.MPK",
+    "sha256": "9681b084e8ec034b833b9a8efb758d06528caab1670658c9f2cde3cf583ee5e4"
+  },
+  "data/savegame/threedm.mpk": {
+    "source": "data/SAVEGAME/ThreeDM.MPK",
+    "sha256": "566b59b01bb28534b4a0bbaf1d1eb0e9bef862df30ed84647d01f7c2bc1b2679"
+  },
+  "data/savegame/threena.mpk": {
+    "source": "data/SAVEGAME/THREENA.MPK",
+    "sha256": "626868ff1bb60863d264d7d437662bdfc1229be34b41689b5d9ca42ca5fc81e9"
+  },
+  "data/savegame/trialv1.1.mpk": {
+    "source": "data/SAVEGAME/TrialV1.1.mpk",
+    "sha256": "9f1944f62263a1d6f017143bc2d60fa591fd26f41211e209c31d652f67c963e5"
+  },
+  "data/savegame/uk2.mpk": {
+    "source": "data/SAVEGAME/UK2.mpk",
+    "sha256": "ead78d13d6f00f76dab928a7db6709bc50552ce2aa6dbb870018e1469dd44fbd"
+  },
+  "data/savegame/urbana.mpk": {
+    "source": "data/SAVEGAME/URBANA.MPK",
+    "sha256": "0e5b05fc8d0c66da31c4394695b8761f4e6fcf02137b83d551ec684d79ebaee4"
+  },
+  "data/savegame/wetnwild.mpk": {
+    "source": "data/SAVEGAME/WETNWILD.MPK",
+    "sha256": "cf8b523f7dabc72ada2c94ae535945f0fa56d9acc61f2a7b79e033194495d5bb"
+  }
+}
